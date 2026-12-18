@@ -1,0 +1,19 @@
+{
+  "projectUUID" : "2b652b1c-1fb8-4942-b8bd-c9aa7b05d984",
+  "fids" : [ {
+    "fidId" : "5b0fee8f-86b0-4ce1-9db6-1ec55065cedf",
+    "name" : "Function_Id_1",
+    "description" : "Function identifier for Customer Faults",
+    "selectedDFCErrors" : [ ]
+  }, {
+    "fidId" : "17e6d840-92c0-4625-9dbe-c86151ba9b91",
+    "name" : "Function_Id_2",
+    "description" : "Function identifier for Customer Faults",
+    "selectedDFCErrors" : [ "81dfc614-b895-4e50-b8a2-2c4373c0ad55" ]
+  }, {
+    "fidId" : "589095b0-d2ad-41d6-a53e-78a876baa2f7",
+    "name" : "Function_Id_3",
+    "description" : "Function identifier for Customer Faults",
+    "selectedDFCErrors" : [ ]
+  } ]
+}

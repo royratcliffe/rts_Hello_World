@@ -1,0 +1,264 @@
+{
+  "projectUUID" : "2b652b1c-1fb8-4942-b8bd-c9aa7b05d984",
+  "osList" : [ {
+    "osId" : "c74c9cf0-c26b-463d-b4de-c3078cbcd524",
+    "name" : "RTAOS",
+    "executionTimeInSeconds" : 0,
+    "osProcesses" : [ {
+      "processId" : "aa6a730a-8ac6-4ea7-bc80-541024875d6a",
+      "name" : "RTAOS_Processes",
+      "run" : false,
+      "postRun" : false
+    } ],
+    "osTasks" : [ {
+      "taskId" : "d2d38303-d4d9-478e-bd8d-eb06b9892cee",
+      "name" : "RTAOS_Tasks",
+      "core" : "CORE_1",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "dcedfc9f-ee2c-4e4b-9018-2d058dc99681",
+      "name" : "OS_100ms_Task",
+      "core" : "CORE_1",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "e4b147d3-1227-41c9-b4cb-6c5d547c0470",
+      "name" : "OS_10ms_Task",
+      "core" : "CORE_1",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "8ea41f44-bb89-4fd1-9731-d816193e2ded",
+      "name" : "OS_1ms_Task",
+      "core" : "CORE_1",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "12c19454-febc-490d-999f-9593f4a49379",
+      "name" : "OS_20ms_Task",
+      "core" : "CORE_1",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "e91c22a4-c2c3-4fae-adbb-ecb3303af1ad",
+      "name" : "OS_40ms_Task",
+      "core" : "CORE_1",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "975418be-f621-4532-84eb-339d58914d5a",
+      "name" : "OS_80ms_Task",
+      "core" : "CORE_1",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "3cb7181f-bee2-49c6-a191-541452adb808",
+      "name" : "OS_2ms_Task",
+      "core" : "CORE_1",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "4ca41db6-b477-47ad-b1ab-0dd1f99e9845",
+      "name" : "OS_50ms_Task",
+      "core" : "CORE_1",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "82a5d854-a355-42f1-a778-407149c7230a",
+      "name" : "OS_5ms_Task",
+      "core" : "CORE_1",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "3a82df4f-9b83-43a2-9011-99df43698d48",
+      "name" : "OS_Asw1Bg_Task",
+      "core" : "CORE_1",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "98591569-b5c3-447c-8ffb-967e11bbfb5c",
+      "name" : "OS_IniDrv_Task",
+      "core" : "CORE_1",
+      "osProcesses" : [ {
+        "name" : "OsIniProc",
+        "run" : false,
+        "postRun" : false
+      } ]
+    }, {
+      "taskId" : "bf33e7e8-2ea3-42d7-b2eb-fc8baf313f4f",
+      "name" : "OS_Shutdown_Asw1_Task",
+      "core" : "CORE_1",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "d45d0342-98df-4ac7-96ee-2a2370e7951d",
+      "name" : "OS_1ms_Task_Untrusted",
+      "core" : "CORE_1",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "d3df1499-a93f-4702-9fcb-483b20f84a23",
+      "name" : "OS_10ms_Task_Untrusted",
+      "core" : "CORE_1",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "8ae78627-8e2b-4a44-bd08-9adb2d04d5cf",
+      "name" : "OS_2ms_Task_Untrusted",
+      "core" : "CORE_1",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "965b4f62-480b-4dee-96c6-e78aabe57611",
+      "name" : "OS_20ms_Task_Untrusted",
+      "core" : "CORE_1",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "43f494f9-f689-4335-b78e-39eaf3c35f5a",
+      "name" : "OS_5ms_Task_Untrusted",
+      "core" : "CORE_1",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "ce46a4f6-adcd-41db-9755-128065f14dd5",
+      "name" : "OS_40ms_Task_Untrusted",
+      "core" : "CORE_1",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "2ecb63ef-3bd7-4eea-8f94-194f2cfd9fba",
+      "name" : "OS_50ms_Task_Untrusted",
+      "core" : "CORE_1",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "24296f28-b1fb-43d9-b1da-2aa2c66712cf",
+      "name" : "OS_80ms_Task_Untrusted",
+      "core" : "CORE_1",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "e3aac3ee-328e-4b75-8251-eb8899c3de9c",
+      "name" : "OS_100ms_Task_Untrusted",
+      "core" : "CORE_1",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "5cc00f6a-29c1-49ba-bb40-1abde048e216",
+      "name" : "OS_AswBg_Task_Untrusted",
+      "core" : "CORE_1",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "ea62616e-b4bc-4984-9f7a-cdc6adc95fd0",
+      "name" : "OS_IniDrv_Task_Untrusted",
+      "core" : "CORE_1",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "27ac8527-e253-4d93-ae74-8351348b2de3",
+      "name" : "OS_AswShutdown_Task_Untrusted",
+      "core" : "CORE_1",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "11068e22-6f4c-4166-9218-e763da3f7303",
+      "name" : "OS_core2_AswBg_Task",
+      "core" : "CORE_2",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "7917e91b-0115-40f7-b401-59b5411900b2",
+      "name" : "OS_core2_1ms_Task",
+      "core" : "CORE_2",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "7da7bc92-9484-453e-b5d4-947e52d75e2f",
+      "name" : "OS_core2_2ms_Task",
+      "core" : "CORE_2",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "d7e66c07-72a7-4c49-8ddf-3425edbdb93a",
+      "name" : "OS_core2_5ms_Task",
+      "core" : "CORE_2",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "e38de000-e387-4a0c-90a5-fc1f5033fb1e",
+      "name" : "OS_core2_10ms_Task",
+      "core" : "CORE_2",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "8fd850b0-498f-4bf7-8e1b-87cb633a9bee",
+      "name" : "OS_core2_20ms_Task",
+      "core" : "CORE_2",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "d56b9cee-9878-46d3-8798-f552ec5ea83e",
+      "name" : "OS_core2_40ms_Task",
+      "core" : "CORE_2",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "8abad1c3-fe0b-4a16-8bb2-386578a287c5",
+      "name" : "OS_core2_50ms_Task",
+      "core" : "CORE_2",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "aa1ac20d-23a4-4e91-b5ad-11fd5353a036",
+      "name" : "OS_core2_80ms_Task",
+      "core" : "CORE_2",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "a084cac0-d591-48d2-8e67-87d5cbfa0482",
+      "name" : "OS_core2_100ms_Task",
+      "core" : "CORE_2",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "649e25e4-4684-4e63-9a8a-915c3f2ec4d2",
+      "name" : "OS_core2_IniDrv_Task",
+      "core" : "CORE_2",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "ca55422e-8b6f-4d7c-ae5d-ff4771e679cf",
+      "name" : "OS_core2_AswShutdown_Task",
+      "core" : "CORE_2",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "a51efd36-8c0f-475e-a9af-98ff00dce349",
+      "name" : "OS_core3_AswBg_Task",
+      "core" : "CORE_3",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "d0a1a4c4-6ceb-48b7-9385-380870814fda",
+      "name" : "OS_core3_1ms_Task",
+      "core" : "CORE_3",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "aadb9843-9ee4-4155-8170-becb8d09c379",
+      "name" : "OS_core3_2ms_Task",
+      "core" : "CORE_3",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "b3674c2f-b8ec-4124-b637-dca42b96dee7",
+      "name" : "OS_core3_5ms_Task",
+      "core" : "CORE_3",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "3fb6f50f-493a-4ffd-90e5-cd72cec35b01",
+      "name" : "OS_core3_10ms_Task",
+      "core" : "CORE_3",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "ba1e3c53-360c-4082-9373-529a7a99115c",
+      "name" : "OS_core3_20ms_Task",
+      "core" : "CORE_3",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "e37668a5-8beb-445c-9ac4-b5f5708ce3bc",
+      "name" : "OS_core3_40ms_Task",
+      "core" : "CORE_3",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "135752a5-76bf-4b79-8fd5-559c7626bd5f",
+      "name" : "OS_core3_50ms_Task",
+      "core" : "CORE_3",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "f6081277-a1e2-4ef5-a1d8-c1b417760836",
+      "name" : "OS_core3_80ms_Task",
+      "core" : "CORE_3",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "d8bc037e-17a0-4cff-97d4-833f6e15e7a9",
+      "name" : "OS_core3_100ms_Task",
+      "core" : "CORE_3",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "e246f4c5-41a1-481b-adf1-9aca1bad47d3",
+      "name" : "OS_core3_IniDrv_Task",
+      "core" : "CORE_3",
+      "osProcesses" : [ ]
+    }, {
+      "taskId" : "9272f764-86d0-4125-a017-255f9c41e518",
+      "name" : "OS_core3_AswShutdown_Task",
+      "core" : "CORE_3",
+      "osProcesses" : [ ]
+    } ]
+  } ]
+}

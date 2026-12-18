@@ -1,0 +1,100 @@
+{
+  "projectUUID" : "2b652b1c-1fb8-4942-b8bd-c9aa7b05d984",
+  "securityAccessBlocks" : [ {
+    "blockId" : "635be562-e72f-408d-bb71-73aafe314f1f",
+    "securityLevel" : 0,
+    "name" : "Non_Secure",
+    "sizeOfKey" : 16,
+    "sizeOfSeed" : 16,
+    "compareKeyFnc" : "rbr_udsCustSec_evalKey",
+    "delayTime" : 0.5,
+    "delayTimeOnBoot" : 0.5,
+    "getSeedFnc" : "rbr_udsCustSec_getSeed",
+    "numAttDelay" : 3,
+    "numAttLock" : 10,
+    "usePort" : "USE_SYNCH_FNC",
+    "sessionRefs" : [ "DEFAULT_SESSION", "PROGRAMMING_SESSION", "EXTENDED_DIAGNOSTIC_SESSION", "SAFETY_SYSTEM_DIAGNOSTIC_SESSION", "EOL_SESSION" ],
+    "services" : [ {
+      "name" : "ECUReset",
+      "addServiceIndicator" : false
+    }, {
+      "name" : "CommunicationControl",
+      "addServiceIndicator" : false
+    }, {
+      "name" : "ControlDTCSetting",
+      "addServiceIndicator" : false
+    }, {
+      "name" : "ClearDiagnosticInformation",
+      "addServiceIndicator" : false
+    }, {
+      "name" : "RoutineControl",
+      "addServiceIndicator" : false
+    } ]
+  }, {
+    "blockId" : "84831d2f-1e36-48ce-a9b3-e89b34e98c3a",
+    "securityLevel" : 1,
+    "name" : "Customer_1",
+    "sizeOfKey" : 16,
+    "sizeOfSeed" : 16,
+    "compareKeyFnc" : "rbr_udsCustSec_evalKey",
+    "delayTime" : 10.0,
+    "delayTimeOnBoot" : 0.5,
+    "getSeedFnc" : "rbr_udsCustSec_getSeed",
+    "numAttDelay" : 1,
+    "numAttLock" : 3,
+    "usePort" : "USE_ASYNCH_FNC",
+    "sessionRefs" : [ "EXTENDED_DIAGNOSTIC_SESSION" ],
+    "services" : [ {
+      "name" : "ECUReset",
+      "addServiceIndicator" : true
+    }, {
+      "name" : "CommunicationControl",
+      "addServiceIndicator" : false
+    }, {
+      "name" : "ControlDTCSetting",
+      "addServiceIndicator" : false
+    }, {
+      "name" : "ClearDiagnosticInformation",
+      "addServiceIndicator" : false
+    }, {
+      "name" : "RoutineControl",
+      "addServiceIndicator" : false
+    } ]
+  }, {
+    "blockId" : "38e814cb-aad0-45ab-a544-6199c150113c",
+    "securityLevel" : 2,
+    "name" : "Customer_2",
+    "sizeOfKey" : 16,
+    "sizeOfSeed" : 16,
+    "compareKeyFnc" : "rbr_udsCustSec_evalKey",
+    "delayTime" : 10.0,
+    "delayTimeOnBoot" : 0.5,
+    "getSeedFnc" : "rbr_udsCustSec_getSeed",
+    "numAttDelay" : 1,
+    "numAttLock" : 3,
+    "usePort" : "USE_ASYNCH_FNC",
+    "sessionRefs" : [ "EXTENDED_DIAGNOSTIC_SESSION" ],
+    "services" : [ {
+      "name" : "ECUReset",
+      "addServiceIndicator" : true
+    }, {
+      "name" : "CommunicationControl",
+      "addServiceIndicator" : false
+    }, {
+      "name" : "ControlDTCSetting",
+      "addServiceIndicator" : false
+    }, {
+      "name" : "ClearDiagnosticInformation",
+      "addServiceIndicator" : false
+    }, {
+      "name" : "RoutineControl",
+      "addServiceIndicator" : false
+    } ]
+  } ],
+  "securityManager" : [ {
+    "name" : "UDSSecurityManager",
+    "useBodasSecurityManager" : true,
+    "securitySessions" : [ "DEFAULT_SESSION", "PROGRAMMING_SESSION", "EXTENDED_DIAGNOSTIC_SESSION", "SAFETY_SYSTEM_DIAGNOSTIC_SESSION", "EOL_SESSION" ],
+    "securityServices" : [ "ECUReset", "CommunicationControl", "ControlDTCSetting", "ClearDiagnosticInformation", "RoutineControl" ]
+  } ]
+}

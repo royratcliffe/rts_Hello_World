@@ -1,0 +1,11 @@
+{
+  "projectUUID" : "2b652b1c-1fb8-4942-b8bd-c9aa7b05d984",
+  "csaSizeConfig" : [ {
+    "coreZeroSize" : 70,
+    "coreOneSize" : 60
+  } ],
+  "stackSizeConfig" : [ {
+    "coreZeroSize" : 6528,
+    "coreOneSize" : 6528
+  } ]
+}

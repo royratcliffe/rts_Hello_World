@@ -1,0 +1,9 @@
+{
+  "projectUUID" : "2b652b1c-1fb8-4942-b8bd-c9aa7b05d984",
+  "name" : "XCP",
+  "masterNode" : "2045",
+  "slaveNode" : "2046",
+  "canChannelRef" : "CAN_3",
+  "canChannels" : [ "CAN_4", "CAN_3", "CAN_2", "CAN_1" ],
+  "protocol" : "CAN 2.0B"
+}

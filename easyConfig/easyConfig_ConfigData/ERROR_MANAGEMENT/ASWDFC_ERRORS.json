@@ -1,0 +1,126 @@
+[ [ {
+  "dfcErrorId" : "d06106f3-afa1-449b-85a7-61b024ff4fd4",
+  "projectUUID" : "2b652b1c-1fb8-4942-b8bd-c9aa7b05d984",
+  "name" : "DFC_bds_TimeInRowDebFault",
+  "dtcCode" : "0x8003",
+  "ftbCode" : "0x00",
+  "dfesPriority" : "DFES_LowPrio",
+  "description" : "DFC for customer ",
+  "edClass" : "cb00ca32-7097-474a-9208-6679159b74e7",
+  "debounceMethodType" : "TIME_IN_ROW",
+  "debounceMethod" : {
+    "calParamName" : "bds_dsm_TimeInRow",
+    "defectLimit" : "1",
+    "name" : "TimeInRow",
+    "okLimit" : "1",
+    "ratio" : null
+  },
+  "dfcConfig" : {
+    "spnCode" : "0x00",
+    "fmiCode" : "0x00",
+    "milLamp" : "No",
+    "awlLamp" : "No",
+    "rslLamp" : "No",
+    "protectLamp" : "No"
+  }
+}, {
+  "dfcErrorId" : "81dfc614-b895-4e50-b8a2-2c4373c0ad55",
+  "projectUUID" : "2b652b1c-1fb8-4942-b8bd-c9aa7b05d984",
+  "name" : "DFC_bds_NoDebFault1",
+  "dtcCode" : "0x8004",
+  "ftbCode" : "0x00",
+  "dfesPriority" : "DFES_LowPrio",
+  "description" : "DFC for customer ",
+  "edClass" : "cb00ca32-7097-474a-9208-6679159b74e7",
+  "debounceMethodType" : "NATIVE",
+  "debounceMethod" : {
+    "calParamName" : null,
+    "defectLimit" : null,
+    "name" : "Native",
+    "okLimit" : null,
+    "ratio" : null
+  },
+  "dfcConfig" : {
+    "spnCode" : "0x00",
+    "fmiCode" : "0x00",
+    "milLamp" : "No",
+    "awlLamp" : "No",
+    "rslLamp" : "No",
+    "protectLamp" : "No"
+  }
+}, {
+  "dfcErrorId" : "b4826696-bd73-41ec-8339-b446a3c29103",
+  "projectUUID" : "2b652b1c-1fb8-4942-b8bd-c9aa7b05d984",
+  "name" : "DFC_bds_TimeUpDownDebFault",
+  "dtcCode" : "0x8000",
+  "ftbCode" : "0x00",
+  "dfesPriority" : "DFES_LowPrio",
+  "description" : "DFC for customer ",
+  "edClass" : "cb00ca32-7097-474a-9208-6679159b74e7",
+  "debounceMethodType" : "TIME_UP_DOWN",
+  "debounceMethod" : {
+    "calParamName" : "bds_dsm_TimeUpDown",
+    "defectLimit" : "1",
+    "name" : "TimeUpDown",
+    "okLimit" : "1",
+    "ratio" : "1"
+  },
+  "dfcConfig" : {
+    "spnCode" : "0x00",
+    "fmiCode" : "0x00",
+    "milLamp" : "No",
+    "awlLamp" : "No",
+    "rslLamp" : "No",
+    "protectLamp" : "No"
+  }
+}, {
+  "dfcErrorId" : "b0b44e11-c6a9-4f61-bb81-0a7ba10ba91c",
+  "projectUUID" : "2b652b1c-1fb8-4942-b8bd-c9aa7b05d984",
+  "name" : "DFC_bds_EventInRowDebFault",
+  "dtcCode" : "0x8002",
+  "ftbCode" : "0x00",
+  "dfesPriority" : "DFES_LowPrio",
+  "description" : "DFC for customer ",
+  "edClass" : "cb00ca32-7097-474a-9208-6679159b74e7",
+  "debounceMethodType" : "EVENT_IN_ROW",
+  "debounceMethod" : {
+    "calParamName" : "bds_dsm_EventInRow",
+    "defectLimit" : "1",
+    "name" : "EventInRow",
+    "okLimit" : "1",
+    "ratio" : null
+  },
+  "dfcConfig" : {
+    "spnCode" : "0x00",
+    "fmiCode" : "0x00",
+    "milLamp" : "No",
+    "awlLamp" : "No",
+    "rslLamp" : "No",
+    "protectLamp" : "No"
+  }
+}, {
+  "dfcErrorId" : "2070d427-5137-4db2-b5e4-0655c66f2dff",
+  "projectUUID" : "2b652b1c-1fb8-4942-b8bd-c9aa7b05d984",
+  "name" : "DFC_bds_EventUpDownDebFault",
+  "dtcCode" : "0x8001",
+  "ftbCode" : "0x00",
+  "dfesPriority" : "DFES_LowPrio",
+  "description" : "DFC for customer ",
+  "edClass" : "cb00ca32-7097-474a-9208-6679159b74e7",
+  "debounceMethodType" : "EVENT_UP_DOWN",
+  "debounceMethod" : {
+    "calParamName" : "bds_dsm_EventUpDown",
+    "defectLimit" : "1",
+    "name" : "EventUpDown",
+    "okLimit" : "1",
+    "ratio" : "1"
+  },
+  "dfcConfig" : {
+    "spnCode" : "0x00",
+    "fmiCode" : "0x00",
+    "milLamp" : "No",
+    "awlLamp" : "No",
+    "rslLamp" : "No",
+    "protectLamp" : "No"
+  }
+} ] ]

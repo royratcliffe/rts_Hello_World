@@ -1,0 +1,374 @@
+{
+  "projectUUID" : "2b652b1c-1fb8-4942-b8bd-c9aa7b05d984",
+  "name" : "CANBUS",
+  "availableCanSettings" : [ {
+    "name" : "CanControllerBaudrateConfig_3",
+    "controllerSettingId" : "3526c786-3d39-4bb5-b5c5-a6b298f852f2",
+    "baudrate" : "125",
+    "samplingPoint" : "80",
+    "syncJumpWidth" : "4",
+    "tseg1" : null,
+    "tseg2" : null
+  }, {
+    "name" : "CanControllerBaudrateConfig_2",
+    "controllerSettingId" : "2921e1f0-f3bf-4f7a-bfb5-9629d10ebb91",
+    "baudrate" : "250",
+    "samplingPoint" : "80",
+    "syncJumpWidth" : "4",
+    "tseg1" : null,
+    "tseg2" : null
+  }, {
+    "name" : "CanControllerBaudrateConfig_1",
+    "controllerSettingId" : "7d0a09f2-579c-4d2b-b652-5eb4cde202fc",
+    "baudrate" : "500",
+    "samplingPoint" : "80",
+    "syncJumpWidth" : "4",
+    "tseg1" : null,
+    "tseg2" : null
+  }, {
+    "name" : "CanControllerBaudrateConfig_0",
+    "controllerSettingId" : "1e115b33-f443-46e0-b500-f0447159a1f6",
+    "baudrate" : "1000",
+    "samplingPoint" : "80",
+    "syncJumpWidth" : "4",
+    "tseg1" : null,
+    "tseg2" : null
+  }, {
+    "name" : "CanControllerBaudrateConfig_8",
+    "controllerSettingId" : "47877303-6c41-4bfa-86f0-8979368377b3",
+    "baudrate" : "125",
+    "samplingPoint" : "85",
+    "syncJumpWidth" : "4",
+    "tseg1" : null,
+    "tseg2" : null
+  }, {
+    "name" : "CanControllerBaudrateConfig_7",
+    "controllerSettingId" : "b8ad9bfb-b9e2-45a3-b911-bd5f467cdc67",
+    "baudrate" : "250",
+    "samplingPoint" : "85",
+    "syncJumpWidth" : "4",
+    "tseg1" : null,
+    "tseg2" : null
+  }, {
+    "name" : "CanControllerBaudrateConfig_6",
+    "controllerSettingId" : "88e98a3d-54b7-4f91-830c-39fab5169258",
+    "baudrate" : "500",
+    "samplingPoint" : "85",
+    "syncJumpWidth" : "4",
+    "tseg1" : null,
+    "tseg2" : null
+  }, {
+    "name" : "CanControllerBaudrateConfig_5",
+    "controllerSettingId" : "dea54b1d-59d3-4733-a39f-9d3aac2fc6c7",
+    "baudrate" : "1000",
+    "samplingPoint" : "85",
+    "syncJumpWidth" : "4",
+    "tseg1" : null,
+    "tseg2" : null
+  } ],
+  "availableCanFDSettings" : [ {
+    "name" : "CanControllerBaudrateConfig_9_125k_125k_SP_80",
+    "syncJumpWidth" : "4",
+    "nominalBaudrate" : "125",
+    "dataBaudrate" : "125",
+    "samplingPoint" : "80",
+    "canFDControllerSettingsId" : "101e3c4d-eb5b-4e31-ad40-eaf7f3c9a97b"
+  }, {
+    "name" : "CanControllerBaudrateConfig_10_125k_250k_SP_80",
+    "syncJumpWidth" : "4",
+    "nominalBaudrate" : "125",
+    "dataBaudrate" : "250",
+    "samplingPoint" : "80",
+    "canFDControllerSettingsId" : "5a97930d-dbf8-4028-9e2a-2fb338e091ba"
+  }, {
+    "name" : "CanControllerBaudrateConfig_11_125k_500k_SP_80",
+    "syncJumpWidth" : "4",
+    "nominalBaudrate" : "125",
+    "dataBaudrate" : "500",
+    "samplingPoint" : "80",
+    "canFDControllerSettingsId" : "e6ebe39d-1e68-4270-9aa5-87ba519cec03"
+  }, {
+    "name" : "CanControllerBaudrateConfig_12_125k_1000k_SP_80",
+    "syncJumpWidth" : "4",
+    "nominalBaudrate" : "125",
+    "dataBaudrate" : "1000",
+    "samplingPoint" : "80",
+    "canFDControllerSettingsId" : "c9716c52-bf05-44c9-a074-9a4fc3a74628"
+  }, {
+    "name" : "CanControllerBaudrateConfig_13_125k_2000k_SP_80",
+    "syncJumpWidth" : "4",
+    "nominalBaudrate" : "125",
+    "dataBaudrate" : "2000",
+    "samplingPoint" : "80",
+    "canFDControllerSettingsId" : "7b3fd003-b46a-4f3b-a5ad-68cc7f653351"
+  }, {
+    "name" : "CanControllerBaudrateConfig_14_250k_250k_SP_80",
+    "syncJumpWidth" : "4",
+    "nominalBaudrate" : "250",
+    "dataBaudrate" : "250",
+    "samplingPoint" : "80",
+    "canFDControllerSettingsId" : "bdd04f50-c47b-461c-9917-b213ab387d49"
+  }, {
+    "name" : "CanControllerBaudrateConfig_15_250k_500k_SP_80",
+    "syncJumpWidth" : "4",
+    "nominalBaudrate" : "250",
+    "dataBaudrate" : "500",
+    "samplingPoint" : "80",
+    "canFDControllerSettingsId" : "f5514310-2116-46b2-8ebc-76199fb0713c"
+  }, {
+    "name" : "CanControllerBaudrateConfig_16_250k_1000k_SP_80",
+    "syncJumpWidth" : "4",
+    "nominalBaudrate" : "250",
+    "dataBaudrate" : "1000",
+    "samplingPoint" : "80",
+    "canFDControllerSettingsId" : "2b900df2-e45a-4af5-a8fc-3b6f49bf5d7d"
+  }, {
+    "name" : "CanControllerBaudrateConfig_17_250k_2000k_SP_80",
+    "syncJumpWidth" : "4",
+    "nominalBaudrate" : "250",
+    "dataBaudrate" : "2000",
+    "samplingPoint" : "80",
+    "canFDControllerSettingsId" : "82411d90-39fa-4ad6-b46b-d395716202c5"
+  }, {
+    "name" : "CanControllerBaudrateConfig_18_500k_500k_SP_80",
+    "syncJumpWidth" : "4",
+    "nominalBaudrate" : "500",
+    "dataBaudrate" : "500",
+    "samplingPoint" : "80",
+    "canFDControllerSettingsId" : "c3b40548-f67e-46b7-90c9-606f07edcf15"
+  }, {
+    "name" : "CanControllerBaudrateConfig_19_500k_1000k_SP_80",
+    "syncJumpWidth" : "4",
+    "nominalBaudrate" : "500",
+    "dataBaudrate" : "1000",
+    "samplingPoint" : "80",
+    "canFDControllerSettingsId" : "a8a8bbb6-e8d1-4b8c-8c68-d2b45f834ffa"
+  }, {
+    "name" : "CanControllerBaudrateConfig_20_500k_2000k_SP_80",
+    "syncJumpWidth" : "4",
+    "nominalBaudrate" : "500",
+    "dataBaudrate" : "2000",
+    "samplingPoint" : "80",
+    "canFDControllerSettingsId" : "00f898fd-5bbd-40ce-89b0-8b53eed3eeed"
+  }, {
+    "name" : "CanControllerBaudrateConfig_21_1000k_1000k_SP_80",
+    "syncJumpWidth" : "4",
+    "nominalBaudrate" : "1000",
+    "dataBaudrate" : "1000",
+    "samplingPoint" : "80",
+    "canFDControllerSettingsId" : "ee695169-08be-4d68-9647-dec3aed93ceb"
+  }, {
+    "name" : "CanControllerBaudrateConfig_22_1000k_2000k_SP_80",
+    "syncJumpWidth" : "4",
+    "nominalBaudrate" : "1000",
+    "dataBaudrate" : "2000",
+    "samplingPoint" : "80",
+    "canFDControllerSettingsId" : "a93ca4f4-4ea5-4a67-9523-b9ea90d53ee6"
+  }, {
+    "name" : "CanControllerBaudrateConfig_23_125k_125k_SP_85",
+    "syncJumpWidth" : "4",
+    "nominalBaudrate" : "125",
+    "dataBaudrate" : "125",
+    "samplingPoint" : "85",
+    "canFDControllerSettingsId" : "12032756-516c-4f26-b579-0fc5691fcda8"
+  }, {
+    "name" : "CanControllerBaudrateConfig_24_125k_250k_SP_85",
+    "syncJumpWidth" : "4",
+    "nominalBaudrate" : "125",
+    "dataBaudrate" : "250",
+    "samplingPoint" : "85",
+    "canFDControllerSettingsId" : "7dd6479b-29ec-4bef-948f-c8a8ec475895"
+  }, {
+    "name" : "CanControllerBaudrateConfig_25_125k_500k_SP_85",
+    "syncJumpWidth" : "4",
+    "nominalBaudrate" : "125",
+    "dataBaudrate" : "500",
+    "samplingPoint" : "85",
+    "canFDControllerSettingsId" : "576b2da5-e514-4d79-b772-609a527ada6c"
+  }, {
+    "name" : "CanControllerBaudrateConfig_26_125k_1000k_SP_85",
+    "syncJumpWidth" : "4",
+    "nominalBaudrate" : "125",
+    "dataBaudrate" : "1000",
+    "samplingPoint" : "85",
+    "canFDControllerSettingsId" : "c76c01a2-4697-4c34-bf67-ae50a7a6d30a"
+  }, {
+    "name" : "CanControllerBaudrateConfig_27_125k_2000k_SP_85",
+    "syncJumpWidth" : "4",
+    "nominalBaudrate" : "125",
+    "dataBaudrate" : "2000",
+    "samplingPoint" : "85",
+    "canFDControllerSettingsId" : "1ab7b4d1-f0c1-4177-b633-d8ce1e5f3cbd"
+  }, {
+    "name" : "CanControllerBaudrateConfig_28_250k_250k_SP_85",
+    "syncJumpWidth" : "4",
+    "nominalBaudrate" : "250",
+    "dataBaudrate" : "250",
+    "samplingPoint" : "85",
+    "canFDControllerSettingsId" : "bc156e99-0348-4a13-87a3-cd3b8dfc3a81"
+  }, {
+    "name" : "CanControllerBaudrateConfig_29_250k_500k_SP_85",
+    "syncJumpWidth" : "4",
+    "nominalBaudrate" : "250",
+    "dataBaudrate" : "500",
+    "samplingPoint" : "85",
+    "canFDControllerSettingsId" : "15407f5f-b96e-4d17-972d-a52aefe2f280"
+  }, {
+    "name" : "CanControllerBaudrateConfig_30_250k_1000k_SP_85",
+    "syncJumpWidth" : "4",
+    "nominalBaudrate" : "250",
+    "dataBaudrate" : "1000",
+    "samplingPoint" : "85",
+    "canFDControllerSettingsId" : "ea141c8f-23b7-4e15-ba1b-c1bba92cf391"
+  }, {
+    "name" : "CanControllerBaudrateConfig_31_250k_2000k_SP_85",
+    "syncJumpWidth" : "4",
+    "nominalBaudrate" : "250",
+    "dataBaudrate" : "2000",
+    "samplingPoint" : "85",
+    "canFDControllerSettingsId" : "760a7694-c477-4876-aac7-e147ce3972bc"
+  }, {
+    "name" : "CanControllerBaudrateConfig_32_500k_500k_SP_85",
+    "syncJumpWidth" : "4",
+    "nominalBaudrate" : "500",
+    "dataBaudrate" : "500",
+    "samplingPoint" : "85",
+    "canFDControllerSettingsId" : "3c7d6938-bab3-461c-b3e2-1949ac07753a"
+  }, {
+    "name" : "CanControllerBaudrateConfig_33_500k_1000k_SP_85",
+    "syncJumpWidth" : "4",
+    "nominalBaudrate" : "500",
+    "dataBaudrate" : "1000",
+    "samplingPoint" : "85",
+    "canFDControllerSettingsId" : "a4790a16-2b7d-4131-a474-9ec2676e069b"
+  }, {
+    "name" : "CanControllerBaudrateConfig_34_500k_2000k_SP_85",
+    "syncJumpWidth" : "4",
+    "nominalBaudrate" : "500",
+    "dataBaudrate" : "2000",
+    "samplingPoint" : "85",
+    "canFDControllerSettingsId" : "385de3ad-6406-4f1f-93a4-f7a0cbfa244e"
+  }, {
+    "name" : "CanControllerBaudrateConfig_35_1000k_1000k_SP_85",
+    "syncJumpWidth" : "4",
+    "nominalBaudrate" : "1000",
+    "dataBaudrate" : "1000",
+    "samplingPoint" : "85",
+    "canFDControllerSettingsId" : "a8fec5bc-1bc9-4502-a544-e250695910b5"
+  }, {
+    "name" : "CanControllerBaudrateConfig_36_1000k_2000k_SP_85",
+    "syncJumpWidth" : "4",
+    "nominalBaudrate" : "1000",
+    "dataBaudrate" : "2000",
+    "samplingPoint" : "85",
+    "canFDControllerSettingsId" : "9a590973-37bd-4b29-8f05-b5ee3f0225ef"
+  } ],
+  "canChannels" : [ {
+    "channelId" : "f6574142-6843-464a-ad4f-6a08811201ba",
+    "name" : "CAN_1",
+    "controllerId" : 0,
+    "wakeUpEnabled" : false,
+    "wufSupported" : false,
+    "canFDConfigured" : false,
+    "wufConfig" : null,
+    "canLegacy" : {
+      "channelId" : "51f8c0fa-b104-492b-a28c-4fb12d802b35",
+      "noOfReceiveDataBoxes" : 30,
+      "noOfTransmitDataBoxes" : 30,
+      "receiveBufferSize" : 50,
+      "transmitBufferSize" : 50
+    },
+    "canFDLegacy" : {
+      "channelId" : "51f8c0fa-b104-492b-a28c-4fb12d802b35",
+      "noOfReceiveDataBoxes" : 1,
+      "noOfTransmitDataBoxes" : 1,
+      "receiveBufferSize" : 1,
+      "transmitBufferSize" : 1
+    },
+    "appliedCanSetting" : "2921e1f0-f3bf-4f7a-bfb5-9629d10ebb91",
+    "appliedCanFDSetting" : "82411d90-39fa-4ad6-b46b-d395716202c5",
+    "frames" : [ ]
+  }, {
+    "channelId" : "e347d90c-bcca-4803-abc6-fc450491d4cb",
+    "name" : "CAN_2",
+    "controllerId" : 1,
+    "wakeUpEnabled" : false,
+    "wufSupported" : false,
+    "canFDConfigured" : false,
+    "wufConfig" : null,
+    "canLegacy" : {
+      "channelId" : "3c808c9b-ed20-4ce7-8434-fae28172cb15",
+      "noOfReceiveDataBoxes" : 30,
+      "noOfTransmitDataBoxes" : 30,
+      "receiveBufferSize" : 50,
+      "transmitBufferSize" : 50
+    },
+    "canFDLegacy" : {
+      "channelId" : "3c808c9b-ed20-4ce7-8434-fae28172cb15",
+      "noOfReceiveDataBoxes" : 1,
+      "noOfTransmitDataBoxes" : 1,
+      "receiveBufferSize" : 1,
+      "transmitBufferSize" : 1
+    },
+    "appliedCanSetting" : "2921e1f0-f3bf-4f7a-bfb5-9629d10ebb91",
+    "appliedCanFDSetting" : "82411d90-39fa-4ad6-b46b-d395716202c5",
+    "frames" : [ ]
+  }, {
+    "channelId" : "03e79800-dd35-4662-b4e4-84a0af32e37c",
+    "name" : "CAN_3",
+    "controllerId" : 0,
+    "wakeUpEnabled" : false,
+    "wufSupported" : false,
+    "canFDConfigured" : false,
+    "wufConfig" : null,
+    "canLegacy" : {
+      "channelId" : "af19470a-b122-4303-8139-9b4552a11003",
+      "noOfReceiveDataBoxes" : 30,
+      "noOfTransmitDataBoxes" : 30,
+      "receiveBufferSize" : 50,
+      "transmitBufferSize" : 50
+    },
+    "canFDLegacy" : {
+      "channelId" : "af19470a-b122-4303-8139-9b4552a11003",
+      "noOfReceiveDataBoxes" : 1,
+      "noOfTransmitDataBoxes" : 1,
+      "receiveBufferSize" : 1,
+      "transmitBufferSize" : 1
+    },
+    "appliedCanSetting" : "1e115b33-f443-46e0-b500-f0447159a1f6",
+    "appliedCanFDSetting" : "bc80b989-b95c-43e2-9a89-122edaf171bf",
+    "frames" : [ ]
+  }, {
+    "channelId" : "2896dce4-76c5-45a4-a84d-c980ff87ad19",
+    "name" : "CAN_4",
+    "controllerId" : 3,
+    "wakeUpEnabled" : false,
+    "wufSupported" : false,
+    "canFDConfigured" : false,
+    "wufConfig" : {
+      "name" : "wufConfig",
+      "frameType" : "Standard",
+      "dlc" : 8,
+      "identifier" : "0x0",
+      "identifierMask" : "0x0",
+      "dataMasks" : [ "0xFF", "0xFF", "0xFF", "0xFF", "0xFF", "0xFF", "0xFF", "0xFF" ]
+    },
+    "canLegacy" : {
+      "channelId" : "53297f2b-bdde-4d9d-b9ed-56b7c3a7bd63",
+      "noOfReceiveDataBoxes" : 30,
+      "noOfTransmitDataBoxes" : 30,
+      "receiveBufferSize" : 50,
+      "transmitBufferSize" : 50
+    },
+    "canFDLegacy" : {
+      "channelId" : "53297f2b-bdde-4d9d-b9ed-56b7c3a7bd63",
+      "noOfReceiveDataBoxes" : 1,
+      "noOfTransmitDataBoxes" : 1,
+      "receiveBufferSize" : 1,
+      "transmitBufferSize" : 1
+    },
+    "appliedCanSetting" : "2921e1f0-f3bf-4f7a-bfb5-9629d10ebb91",
+    "appliedCanFDSetting" : "82411d90-39fa-4ad6-b46b-d395716202c5",
+    "frames" : [ ]
+  } ]
+}

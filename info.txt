@@ -1,0 +1,10 @@
+MyBODAS Version: 1.0.34
+UUID: 2b652b1c-1fb8-4942-b8bd-c9aa7b05d984
+Project name: Hello_World
+Workflow: 40.ml300-bs.rts
+HW Variant: RC27-18/40
+BSW Version: ml v01.30-bs
+PVER Hash: 0ea9e756d86fffc156cad326c52ad57a2ca08b88
+Last Modified Date: 18/12/2026 9:47:14 AM UTC+0000
+Build Date: 18/12/2026 9:49:29 AM UTC+0000
+Comments:

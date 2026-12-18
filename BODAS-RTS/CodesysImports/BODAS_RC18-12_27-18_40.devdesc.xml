@@ -1,0 +1,766 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<DeviceDescription xmlns="http://www.3s-software.com/schemas/DeviceDescription-1.0.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ts="http://www.3s-software.com/schemas/TargetSettings-0.1.xsd" xsi:schemaLocation="http://www.3s-software.com/schemas/DeviceDescription-1.0.xsd https://de.codesys.com/fileadmin/data/schemas/DeviceDescription-1.0.xsd     http://www.3s-software.com/schemas/TargetSettings-0.1.xsd https://de.codesys.com/fileadmin/data/schemas/TargetSettings-0.1.xsd">
+  <Types namespace="localTypes"/>
+  <Strings namespace="local"/>
+  <Files namespace="local"/>
+  <Device>
+    <DeviceIdentification>
+      <Type>4098</Type>
+      <Id>1001 0700</Id>
+      <Version>3.5.21.0</Version>
+    </DeviceIdentification>
+    <DeviceInfo>
+      <Name name="local:typename">BODAS_RC18-12_27-18_40</Name>
+      <Description name="local:typedescription">CODESYS Control from BRC</Description>
+      <Vendor name="local:3S">Bosch Rexroth AG</Vendor>
+      <OrderNumber>???</OrderNumber>
+    </DeviceInfo>
+    <DriverInfo needsBusCycle="false" enableDiagnosis="false">
+      <RequiredLib libname="IoStandard" vendor="System" version="*" identifier="iostandardlib" placeholderlib="IoStandard"/>
+      <RequiredLibEx client="3SLicense" libname="3SLicense" vendor="3S - Smart Software Solutions GmbH" version="0.0.0.0" identifier="_3S_LICENSE" placeholderlib="3SLicense"/>
+    </DriverInfo>
+    <Functional>
+      <ChildObject>
+        <ObjectGuid>8ceeba4e-ac7a-4fbd-9415-bfb2d98668ab</ObjectGuid>
+        <ObjectName>Plc Logic</ObjectName>
+      </ChildObject>
+      <Attribute name="StdCommunicationLink">True</Attribute>
+    </Functional>
+    <ExtendedSettings>
+      <ts:TargetSettings>
+        <ts:section name="runtime_identification">
+          <ts:setting name="version" type="string" access="visible">
+            <ts:value>3.5.21.0</ts:value>
+          </ts:setting>
+        </ts:section>
+        <ts:section name="onlinemanager">
+          <ts:setting name="communication-buffer-size" type="integer" access="edit">
+            <ts:value>65536</ts:value>
+          </ts:setting>
+        </ts:section>
+        <ts:section name="runtime_features">
+          <ts:setting name="locked_mode_supported" type="boolean" access="visible">
+            <ts:value>1</ts:value>
+          </ts:setting>
+          <ts:setting name="default_for_application_info_download" type="boolean" access="visible">
+            <ts:value>1</ts:value>
+          </ts:setting>
+          <ts:setting name="encrypted_download_supported" type="boolean" access="visible">
+            <ts:value>1</ts:value>
+          </ts:setting>
+          <ts:section name="boot_project">
+            <ts:setting name="boot_project_on_download_tag" type="boolean" access="edit">
+              <ts:value>1</ts:value>
+            </ts:setting>
+            <ts:setting name="boot_project_on_download_default" type="boolean" access="edit">
+              <ts:value>1</ts:value>
+            </ts:setting>
+          </ts:section>
+          <ts:setting name="cycle_control_in_iec" type="boolean" access="edit">
+            <ts:value>1</ts:value>
+          </ts:setting>
+          <ts:setting name="force_variables_supported" type="boolean" access="visible">
+            <ts:value>true</ts:value>
+          </ts:setting>
+          <ts:setting name="breakpoints_supported" type="boolean" access="visible">
+            <ts:value>0</ts:value>
+          </ts:setting>
+          <ts:setting name="compact_download" type="boolean" access="visible">
+            <ts:value>1</ts:value>
+          </ts:setting>
+          <ts:setting name="set_next_statement_supported" type="boolean" access="visible">
+            <ts:value>0</ts:value>
+          </ts:setting>
+        </ts:section>
+        <ts:section name="taskconfiguration">
+          <ts:setting name="supportevent" type="boolean" access="visible">
+            <ts:value>1</ts:value>
+          </ts:setting>
+          <ts:setting name="supportextendedwatchdog" type="boolean" access="visible">
+            <ts:value>1</ts:value>
+          </ts:setting>
+          <ts:setting name="defaulttaskpriority" type="integer" access="visible">
+            <ts:value>1</ts:value>
+          </ts:setting>
+          <ts:setting name="maxtaskpriority" type="integer" access="visible">
+            <ts:value>31</ts:value>
+          </ts:setting>
+          <ts:setting name="maxnumoftasks" type="integer" access="visible">
+            <ts:value>5</ts:value>
+            <ts:value>5</ts:value>
+          </ts:setting>
+          <ts:setting name="maxeventtasks" type="integer" access="visible">
+            <ts:value>100</ts:value>
+          </ts:setting>
+          <ts:setting name="maxintervaltasks" type="integer" access="visible">
+            <ts:value>5</ts:value>
+          </ts:setting>
+          <ts:setting name="maxexternalevents" type="integer" access="visible">
+            <ts:value>3</ts:value>
+          </ts:setting>
+          <ts:setting name="maxfreetasks" type="integer" access="visible">
+            <ts:value>3</ts:value>
+          </ts:setting>
+          <ts:setting name="externalevents" type="cdata" access="hidden">
+            <ts:value/>
+          </ts:setting>
+          <ts:setting name="supportstatus" type="boolean" access="visible">
+            <ts:value>1</ts:value>
+          </ts:setting>
+          <ts:setting name="maxstatustasks" type="integer" access="visible">
+            <ts:value>100</ts:value>
+          </ts:setting>
+        </ts:section>
+        <ts:section name="library-management">
+          <ts:section name="library-manager-filter">
+            <ts:section name="filter-entry">
+              <ts:setting name="hide-category" type="string" access="visible">
+                <ts:value>5753032d-83cc-463f-8562-37bcff9c28db</ts:value>
+              </ts:setting>
+            </ts:section>
+          </ts:section>
+          <ts:section name="placeholder-libraries">
+            <!-- **********************************************  3S Placeholder  ***************************************************** -->
+            <ts:setting name="IoDrvBase" type="string" access="visible">
+              <ts:value>IoDrvBase, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="IoDriver Utility" type="string" access="visible">
+              <ts:value>IoDrvUtility, 3.5.18.0 (3S - Smart Software Solutions GmbH)</ts:value>
+            </ts:setting>
+            <ts:setting name="Rts Service Handler" type="string" access="visible">
+              <ts:value>Rts Service Handler, 3.5.17.0 (3S - Smart Software Solutions GmbH)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpApp" type="string" access="visible">
+              <ts:value>CmpApp, 3.5.21.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpAppBP" type="string" access="visible">
+              <ts:value>CmpAppBP, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpAsyncMgr" type="string" access="visible">
+              <ts:value>CmpAsyncMgr, 3.5.21.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpBinTagUtilIec" type="string" access="visible">
+              <ts:value>CmpBinTagUtilIec, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpBitmapPool" type="string" access="visible">
+              <ts:value>CmpBitmapPool, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpChannelClientIec" type="string" access="visible">
+              <ts:value>CmpChannelClientIec, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpChannelServer" type="string" access="visible">
+              <ts:value>CmpChannelServer, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpChecksum" type="string" access="visible">
+              <ts:value>CmpChecksum, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpDynamicText" type="string" access="visible">
+              <ts:value>CmpDynamicText, 3.5.20.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpErrors" type="string" access="visible">
+              <ts:value>CmpErrors, 3.3.1.40 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpEventMgr" type="string" access="visible">
+              <ts:value>CmpEventMgr, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpHilscherCIFX" type="string" access="visible">
+              <ts:value>CmpHilscherCIFX, 3.5.21.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpIecTask" type="string" access="visible">
+              <ts:value>CmpIecTask, 3.5.21.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpIecVarAccess" type="string" access="visible">
+              <ts:value>CmpIecVarAccess, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpIoDrvC" type="string" access="visible">
+              <ts:value>CmpIoDrvC, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpLog" type="string" access="visible">
+              <ts:value>CmpLog, 3.5.21.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpNameServiceClientIec" type="string" access="visible">
+              <ts:value>CmpNameServiceClientIec, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpOPCUAProviderAlarmConfiguration" type="string" access="visible">
+              <ts:value>CmpOPCUAProviderAlarmConfiguration, 3.5.21.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpOPCUAServer" type="string" access="visible">
+              <ts:value>CmpOPCUAServer, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpPLCHandler" type="string" access="visible">
+              <ts:value>CmpPLCHandler, 3.5.18.0 (3S - Smart Software Solutions GmbH)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpRouter" type="string" access="visible">
+              <ts:value>CmpRouter, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpSchedule" type="string" access="visible">
+              <ts:value>CmpSchedule, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpSettings" type="string" access="visible">
+              <ts:value>CmpSettings, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpSIL2" type="string" access="visible">
+              <ts:value>CmpSIL2, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpSoftingProfibus" type="string" access="visible">
+              <ts:value>CmpSoftingProfibus, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpSrv" type="string" access="visible">
+              <ts:value>CmpSrv, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpSysEthernet" type="string" access="visible">
+              <ts:value>SysEthernet, 3.5.21.0 (CODESYS)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpTargetVisu" type="string" access="visible">
+              <ts:value>CmpTargetVisu, 3.5.19.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpTraceMgr" type="string" access="visible">
+              <ts:value>CmpTraceMgr, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpVisuHandler" type="string" access="visible">
+              <ts:value>CmpVisuHandler, 3.5.19.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="Component Manager" type="string" access="visible">
+              <ts:value>Component Manager, 3.5.21.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="CommFB" type="string" access="visible">
+              <ts:value>CommFB, 3.5.21.0 (CODESYS)</ts:value>
+            </ts:setting>
+            <ts:setting name="ARP" type="string" access="visible">
+              <ts:value>ARP, 3.5.17.0 (3S - Smart Software Solutions GmbH)</ts:value>
+            </ts:setting>
+            <ts:setting name="IoStandard" type="string" access="visible">
+              <ts:value>IoStandard, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="iParServer" type="string" access="visible">
+              <ts:value>iParServer, 3.5.21.0 (CODESYS)</ts:value>
+            </ts:setting>
+            <ts:setting name="SDO Server" type="string" access="visible">
+              <ts:value>SDO Server, 3.5.17.0 (3S - Smart Software Solutions GmbH)</ts:value>
+            </ts:setting>
+            <ts:setting name="SysCom" type="string" access="visible">
+              <ts:value>SysCom, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="SysCpuHandling" type="string" access="visible">
+              <ts:value>SysCpuHandling, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="SysCpuMultiCore" type="string" access="visible">
+              <ts:value>SysCpuMultiCore, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="SysDir" type="string" access="visible">
+              <ts:value>SysDir, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="SysEvent" type="string" access="visible">
+              <ts:value>SysEvent, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="SysExcept" type="string" access="visible">
+              <ts:value>SysExcept, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="SysFile" type="string" access="visible">
+              <ts:value>SysFile, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="SysFileAsync" type="string" access="visible">
+              <ts:value>SysFileAsync, 3.5.19.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="SysInt" type="string" access="visible">
+              <ts:value>SysInt, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="SysMem" type="string" access="visible">
+              <ts:value>SysMem, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="SysPci" type="string" access="visible">
+              <ts:value>SysPci, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="SysPort" type="string" access="visible">
+              <ts:value>SysPort, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="SysProcess" type="string" access="visible">
+              <ts:value>SysProcess, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="SysReadWriteLock" type="string" access="visible">
+              <ts:value>SysReadWriteLock, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="SysSem" type="string" access="visible">
+              <ts:value>SysSem, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="SysSemProcess" type="string" access="visible">
+              <ts:value>SysSemProcess, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="SysShm" type="string" access="visible">
+              <ts:value>SysShm, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="SysSocket" type="string" access="visible">
+              <ts:value>SysSocket, 3.5.19.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="SysSocketAsync" type="string" access="visible">
+              <ts:value>SysSocketAsync, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="SysTarget" type="string" access="visible">
+              <ts:value>SysTarget, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="SysTask" type="string" access="visible">
+              <ts:value>SysTask, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="SysTime" type="string" access="visible">
+              <ts:value>SysTime, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="SysTimeCore" type="string" access="visible">
+              <ts:value>SysTimeCore, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="SysTimer" type="string" access="visible">
+              <ts:value>SysTimer, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="SysTimeRtc" type="string" access="visible">
+              <ts:value>SysTimeRtc, 3.5.20.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="SysTypes" type="string" access="visible">
+              <ts:value>SysTypes, 3.1.2.0 (System)</ts:value>
+              <!--Do not use SysTypes any more, use ISysTypes instead -->
+            </ts:setting>
+            <ts:setting name="CmpXMLParser" type="string" access="visible">
+              <ts:value>CmpXMLParser, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="SysSafetyIoBase" type="string" access="visible">
+              <ts:value>SysSafetyIoBase, 3.5.21.0 (CODESYS)</ts:value>
+            </ts:setting>
+            <ts:setting name="IoDrvSafetySp" type="string" access="visible">
+              <ts:value>IoDrvSafetySp, 3.5.21.0 (CODESYS)</ts:value>
+            </ts:setting>
+            <ts:setting name="PSH_Data" type="string" access="visible">
+              <ts:value>PROFIsafeHost_Data, 3.5.21.0 (CODESYS)</ts:value>
+            </ts:setting>
+            <ts:setting name="UDP" type="string" access="visible">
+              <ts:value>UDP, 3.5.21.0 (CODESYS)</ts:value>
+            </ts:setting>
+            <ts:setting name="TCP" type="string" access="visible">
+              <ts:value>TCP, 3.5.21.0 (CODESYS)</ts:value>
+            </ts:setting>
+            <ts:setting name="MemoryUtils" type="string" access="visible">
+              <ts:value>MemoryUtils, 3.5.18.0 (3S - Smart Software Solutions GmbH)</ts:value>
+            </ts:setting>
+            <ts:setting name="Redundancy" type="string" access="visible">
+              <ts:value>Redundancy, 3.5.17.0 (3S - Smart Software Solutions GmbH)</ts:value>
+            </ts:setting>
+            <!-- **********************************************  CAA Placeholder  ***************************************************** -->
+            <ts:setting name="CAA Async Manager" type="string" access="visible">
+              <ts:value>CAA Async Manager Extern, 3.5.21.0 (CAA Technical Workgroup)</ts:value>
+            </ts:setting>
+            <ts:setting name="CAA Behaviour Model" type="string" access="visible">
+              <ts:value>CAA Behaviour Model, 3.5.19.0 (CAA Technical Workgroup)</ts:value>
+            </ts:setting>
+            <ts:setting name="CAA Callback" type="string" access="visible">
+              <ts:value>CAA Callback Extern, 3.5.17.0 (CAA Technical Workgroup)</ts:value>
+            </ts:setting>
+            <ts:setting name="CAA CanL2" type="string" access="visible">
+              <ts:value>CAA Can Low Level Extern, 3.5.21.0 (CAA Technical Workgroup)</ts:value>
+            </ts:setting>
+            <ts:setting name="CAA CanL2I" type="string" access="visible">
+              <ts:value>CAA Can Low Level Imp Extern, 3.5.21.0 (CAA Technical Workgroup)</ts:value>
+            </ts:setting>
+            <ts:setting name="CAA DTUtility" type="string" access="visible">
+              <ts:value>CAA DTUtil Extern, 3.5.17.0 (CAA Technical Workgroup)</ts:value>
+            </ts:setting>
+            <ts:setting name="CAA FB Factory" type="string" access="visible">
+              <ts:value>CAA FB Factory, 3.5.19.0 (CAA Technical Workgroup)</ts:value>
+            </ts:setting>
+            <ts:setting name="CAA File" type="string" access="visible">
+              <ts:value>CAA File, 3.5.19.0 (CAA Technical Workgroup)</ts:value>
+            </ts:setting>
+            <ts:setting name="CAA List And Tree" type="string" access="visible">
+              <ts:value>CAA List And Tree, 3.5.17.0 (CAA Technical Workgroup)</ts:value>
+            </ts:setting>
+            <ts:setting name="CAA Mathematics" type="string" access="visible">
+              <ts:value>CAA Mathematics, 3.5.19.0 (CAA Technical Workgroup)</ts:value>
+            </ts:setting>
+            <ts:setting name="CAA MemBlockMan" type="string" access="visible">
+              <ts:value>CAA Memory Block Manager Extern, 3.5.18.0 (CAA Technical Workgroup)</ts:value>
+            </ts:setting>
+            <ts:setting name="CAA Memory" type="string" access="visible">
+              <ts:value>CAA Memory, 3.5.17.0 (CAA Technical Workgroup)</ts:value>
+            </ts:setting>
+            <ts:setting name="CAA NetBaseSrv" type="string" access="visible">
+              <ts:value>CAA Net Base Services, 3.5.20.0 (CAA Technical Workgroup)</ts:value>
+            </ts:setting>
+            <ts:setting name="CAA ResMan" type="string" access="visible">
+              <ts:value>CAA Ressource Manager Extern, 3.5.17.0 (CAA Technical Workgroup)</ts:value>
+            </ts:setting>
+            <ts:setting name="CAA RTCLK" type="string" access="visible">
+              <ts:value>CAA Real Time Clock Extern, 3.5.17.0 (CAA Technical Workgroup)</ts:value>
+            </ts:setting>
+            <ts:setting name="CAA SegBufMan" type="string" access="visible">
+              <ts:value>CAA Segmented Buffer Manager Extern, 3.5.17.0 (CAA Technical Workgroup)</ts:value>
+            </ts:setting>
+            <ts:setting name="CAA SerialCom" type="string" access="visible">
+              <ts:value>CAA SerialCom, 3.5.17.0 (CAA Technical Workgroup)</ts:value>
+            </ts:setting>
+            <ts:setting name="CAA Storage" type="string" access="visible">
+              <ts:value>CAA Storage, 3.5.21.0 (CAA Technical Workgroup)</ts:value>
+            </ts:setting>
+            <ts:setting name="CAA Storage Imp" type="string" access="visible">
+              <ts:value>3S Storage, 3.5.17.0 (3S - Smart Software Solutions GmbH)</ts:value>
+            </ts:setting>
+            <ts:setting name="CAA Tick" type="string" access="visible">
+              <ts:value>CAA Tick Extern, 3.5.17.0 (CAA Technical Workgroup)</ts:value>
+            </ts:setting>
+            <ts:setting name="CAA TickUtil" type="string" access="visible">
+              <ts:value>CAA TickUtil Extern, 3.5.17.0 (CAA Technical Workgroup)</ts:value>
+            </ts:setting>
+            <ts:setting name="CAA Types" type="string" access="visible">
+              <ts:value>CAA Types Extern, 3.5.17.0 (CAA Technical Workgroup)</ts:value>
+            </ts:setting>
+            <ts:setting name="CAA Device Diagnosis" type="string" access="visible">
+              <ts:value>CAA Device Diagnosis, 3.5.21.0 (CAA Technical Workgroup)</ts:value>
+            </ts:setting>
+            <!-- **********************************************  NetVar Placeholders  *************************************************************-->
+            <ts:setting name="NetVarUdp" type="string" access="visible">
+              <ts:value>NetVarUdp, 3.5.20.0 (System)</ts:value>
+            </ts:setting>
+            <!-- *********************************  Security related Placeholders  *************************************************************-->
+            <ts:setting name="CmpCrypto" type="string" access="visible">
+              <ts:value>CmpCrypto, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpTls" type="string" access="visible">
+              <ts:value>CmpTls, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpX509Cert" type="string" access="visible">
+              <ts:value>CmpX509Cert, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="SysSocket2" type="string" access="visible">
+              <ts:value>SysSocket2, 3.5.19.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="SysSocket2 Implementation" type="string" access="visible">
+              <ts:value>SysSocket2 Implementation, 3.5.19.0 (System)</ts:value>
+            </ts:setting>
+            <!-- *********************************  BACnet  *************************************************************-->
+            <ts:setting name="CmpBACnet" type="string" access="visible">
+              <ts:value>CmpBACnet, 3.5.18.0 (3S - Smart Software Solutions GmbH)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpBACnet2" type="string" access="visible">
+              <ts:value>CmpBACnet2, 3.5.20.0 (System)</ts:value>
+            </ts:setting>
+            <!-- *********************************  KNX  *************************************************************-->
+            <ts:setting name="CmpKNX" type="string" access="visible">
+              <ts:value>CmpKNX, 3.5.21.0 (CODESYS)</ts:value>
+            </ts:setting>
+            <!-- *********************************  EL6751  *************************************************************-->
+            <ts:setting name="CmpEL6751CanDrv" type="string" access="visible">
+              <ts:value>CmpEL6751CanDrv, 3.5.21.0 (CODESYS)</ts:value>
+            </ts:setting>
+            <!-- *********************************  CmpCharDevice Container ********************************************************-->
+            <ts:setting name="CmpCharDevice" type="string" access="visible">
+              <ts:value>CmpCharDevice, 3.5.19.0 (3S - Smart Software Solutions GmbH)</ts:value>
+            </ts:setting>
+            <!-- *********************************  optional Runtime components **********************************************-->
+            <ts:setting name="SysPipeWindows Implementation" type="string" access="visible">
+              <ts:value>NotImplementedByDevice, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="SysProcess Implementation" type="string" access="visible">
+              <ts:value>NotImplementedByDevice, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="SysSem Implementation" type="string" access="visible">
+              <ts:value>NotImplementedByDevice, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="SysShm Implementation" type="string" access="visible">
+              <ts:value>NotImplementedByDevice, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="SysSocket Implementation" type="string" access="visible">
+              <ts:value>NotImplementedByDevice, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpEventMgr Implementation" type="string" access="visible">
+              <ts:value>NotImplementedByDevice, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpIecVarAccess Implementation" type="string" access="visible">
+              <ts:value>NotImplementedByDevice, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpOPCUAClient Implementation" type="string" access="visible">
+              <ts:value>NotImplementedByDevice, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpOPCUAProviderAlarmConfiguration Implementation" type="string" access="visible">
+              <ts:value>NotImplementedByDevice, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpOPCUAServer Implementation" type="string" access="visible">
+              <ts:value>NotImplementedByDevice, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpOPCUAStack Implementation" type="string" access="visible">
+              <ts:value>NotImplementedByDevice, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpTls Implementation" type="string" access="visible">
+              <ts:value>NotImplementedByDevice, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpCrypto Implementation" type="string" access="visible">
+              <ts:value>NotImplementedByDevice, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpX509Cert Implementation" type="string" access="visible">
+              <ts:value>NotImplementedByDevice, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="Redundancy Implementation" type="string" access="visible">
+              <ts:value>NotImplementedByDevice, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpRedundancyConnection Implementation" type="string" access="visible">
+              <ts:value>NotImplementedByDevice, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpCharDevice Implementation" type="string" access="visible">
+              <ts:value>NotImplementedByDevice, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpUserMgr Implementation" type="string" access="visible">
+              <ts:value>NotImplementedByDevice, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="SysGraphicLight Implementation" type="string" access="visible">
+              <ts:value>NotImplementedByDevice, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpWebServer Implementation" type="string" access="visible">
+              <ts:value>NotImplementedByDevice, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+            <ts:setting name="CmpIoMgr Implementation" type="string" access="visible">
+              <ts:value>CmpIoMgr Implementation, 3.5.17.0 (System)</ts:value>
+            </ts:setting>
+          </ts:section>
+        </ts:section>
+        <ts:section name="recipemanagement">
+          <ts:setting name="supportedbydevice" type="boolean" access="visible">
+            <ts:value>0</ts:value>
+          </ts:setting>
+        </ts:section>
+        <ts:section name="symbolconfiguration">
+          <ts:setting name="generate_as_separate_application" type="boolean" access="visible">
+            <ts:value>0</ts:value>
+          </ts:setting>
+        </ts:section>
+        <ts:section name="memory-layout">
+          <ts:setting name="max-stack-size" type="integer" access="visible">
+            <ts:value>0</ts:value>
+          </ts:setting>
+          <ts:setting name="dynamic-retain" type="boolean" access="visible">
+            <ts:value>true</ts:value>
+          </ts:setting>
+          <ts:setting name="dynamic-persistent" type="boolean" access="visible">
+            <ts:value>true</ts:value>
+          </ts:setting>
+          <ts:setting name="allocation-plus-in-percent" type="integer" access="visible">
+            <ts:value>30</ts:value>
+          </ts:setting>
+          <ts:section name="areas">
+            <ts:setting name="number" type="integer" access="visible">
+              <ts:value>8</ts:value>
+            </ts:setting>
+			<ts:section name="area_0">
+				<!-- CODE memory  -->
+				<ts:setting name="flags" type="integer" access="visible">
+					<ts:value>0x0042</ts:value>
+				</ts:setting>
+				<ts:setting name="area_flags" type="integer" access="visible">
+                    <ts:value>0x10</ts:value>
+                </ts:setting>
+				<ts:setting name="start-address" type="integer" access="visible">
+					<ts:value>0x803C0000</ts:value>
+				</ts:setting>
+				<ts:setting name="minimal-area-size" type="integer" access="visible">
+                    <ts:value>0x43F3FF</ts:value>
+                </ts:setting>
+                <ts:setting name="maximal-area-size" type="integer" access="visible">
+                    <ts:value>0x43F3FF</ts:value>
+                </ts:setting>
+            </ts:section>
+			<ts:section name="area_1">
+			    <!-- DATA memory except retain and persistant RAM0 trusted-->
+                <ts:setting name="flags" type="integer" access="visible">
+                    <ts:value>0xf69d</ts:value>
+                </ts:setting>
+				<ts:setting name="area_flags" type="integer" access="visible">
+                    <ts:value>0x10</ts:value>
+                </ts:setting>
+				<ts:setting name="start-address" type="integer" access="visible">
+					<ts:value>0x70014000</ts:value>
+				</ts:setting>
+				<ts:setting name="minimal-area-size" type="integer" access="visible">
+                    <ts:value>0x10000</ts:value>
+                </ts:setting>
+                <ts:setting name="maximal-area-size" type="integer" access="visible">
+                    <ts:value>0x10000</ts:value>
+                </ts:setting>
+            </ts:section>
+			<ts:section name="area_2">
+			    <!-- DATA memory except retain and persistant SYSRAM trusted-->
+                <ts:setting name="flags" type="integer" access="visible">
+                    <ts:value>0xf69d</ts:value>
+                </ts:setting>
+				<ts:setting name="area_flags" type="integer" access="visible">
+                    <ts:value>0x10</ts:value>
+                </ts:setting>
+				<ts:setting name="start-address" type="integer" access="visible">
+					<ts:value>0xb0040400</ts:value>
+				</ts:setting>
+				<ts:setting name="minimal-area-size" type="integer" access="visible">
+                    <ts:value>0x1E000</ts:value>
+                </ts:setting>
+                <ts:setting name="maximal-area-size" type="integer" access="visible">
+                    <ts:value>0x1E000</ts:value>
+                </ts:setting>
+            </ts:section>
+			<ts:section name="area_3">
+			    <!-- DATA memory except retain and persistant PRAM0 trusted-->
+                <ts:setting name="flags" type="integer" access="visible">
+                    <ts:value>0xf69d</ts:value>
+                </ts:setting>
+				<ts:setting name="area_flags" type="integer" access="visible">
+                    <ts:value>0x10</ts:value>
+                </ts:setting>
+				<ts:setting name="start-address" type="integer" access="visible">
+					<ts:value>0x70104400</ts:value>
+				</ts:setting>
+				<ts:setting name="minimal-area-size" type="integer" access="visible">
+                    <ts:value>0x5000</ts:value>
+                </ts:setting>
+                <ts:setting name="maximal-area-size" type="integer" access="visible">
+                    <ts:value>0x5000</ts:value>
+                </ts:setting>
+            </ts:section>
+			<ts:section name="area_4">
+			    <!-- DATA memory except retain and persistant PRAM1 trusted-->
+                <ts:setting name="flags" type="integer" access="visible">
+                    <ts:value>0xf69d</ts:value>
+                </ts:setting>
+				<ts:setting name="area_flags" type="integer" access="visible">
+                    <ts:value>0x10</ts:value>
+                </ts:setting>
+				<ts:setting name="start-address" type="integer" access="visible">
+					<ts:value>0x60104400</ts:value>
+				</ts:setting>
+				<ts:setting name="minimal-area-size" type="integer" access="visible">
+                    <ts:value>0x4000</ts:value>
+                </ts:setting>
+                <ts:setting name="maximal-area-size" type="integer" access="visible">
+                    <ts:value>0x4000</ts:value>
+                </ts:setting>
+            </ts:section>	
+			<ts:section name="area_5">
+			    <!-- DATA memory except retain and persistant PRAM2 trusted-->
+                <ts:setting name="flags" type="integer" access="visible">
+                    <ts:value>0xf69d</ts:value>
+                </ts:setting>
+				<ts:setting name="area_flags" type="integer" access="visible">
+                    <ts:value>0x10</ts:value>
+                </ts:setting>
+				<ts:setting name="start-address" type="integer" access="visible">
+					<ts:value>0x50104400</ts:value>
+				</ts:setting>
+				<ts:setting name="minimal-area-size" type="integer" access="visible">
+                    <ts:value>0x7000</ts:value>
+                </ts:setting>
+                <ts:setting name="maximal-area-size" type="integer" access="visible">
+                    <ts:value>0x7000</ts:value>
+                </ts:setting>
+            </ts:section>
+			<ts:section name="area_6">
+			    <!-- DATA memory except retain and persistant PRAM3 trusted-->
+                <ts:setting name="flags" type="integer" access="visible">
+                    <ts:value>0xf69d</ts:value>
+                </ts:setting>
+				<ts:setting name="area_flags" type="integer" access="visible">
+                    <ts:value>0x10</ts:value>
+                </ts:setting>
+				<ts:setting name="start-address" type="integer" access="visible">
+					<ts:value>0x40104400</ts:value>
+				</ts:setting>
+				<ts:setting name="minimal-area-size" type="integer" access="visible">
+                    <ts:value>0x2000</ts:value>
+                </ts:setting>
+                <ts:setting name="maximal-area-size" type="integer" access="visible">
+                    <ts:value>0x2000</ts:value>
+                </ts:setting>
+            </ts:section>			
+			<ts:section name="area_7">
+			    <!-- DATA memory except retain and persistant RAM1 UN-Trusted-->
+                <ts:setting name="flags" type="integer" access="visible">
+                    <ts:value>0x0800</ts:value>
+                </ts:setting>
+				<ts:setting name="area_flags" type="integer" access="visible">
+                    <ts:value>0x10</ts:value>
+                </ts:setting>
+				<ts:setting name="start-address" type="integer" access="visible">
+					<ts:value>0x60038ff0</ts:value>
+				</ts:setting>
+				<ts:setting name="minimal-area-size" type="integer" access="visible">
+                    <ts:value>0x3000</ts:value>
+                </ts:setting>
+                <ts:setting name="maximal-area-size" type="integer" access="visible">
+                    <ts:value>0x3000</ts:value>
+                </ts:setting>
+            </ts:section>
+          </ts:section>
+          <ts:setting name="constants-in-own-segment" type="boolean" access="visible">
+            <ts:value>1</ts:value>
+          </ts:setting>
+          <ts:setting name="code-segment-header-size" type="integer" access="visible">
+            <ts:value>112</ts:value>
+          </ts:setting>
+          <ts:setting name="pack-mode" type="integer" access="visible">
+            <ts:value>4</ts:value>
+          </ts:setting>
+          <ts:setting name="minimal-structure-granularity" type="integer" access="visible">
+            <ts:value>2</ts:value>
+          </ts:setting>
+        </ts:section>
+        <ts:section name="codegenerator">
+          <ts:setting name="breakpoint-mark-after-external-call" type="boolean" access="visible">
+            <ts:value>0</ts:value>
+          </ts:setting>
+          <ts:setting name="compiler-defines" type="string" access="visible">
+            <ts:value/>
+          </ts:setting>
+          <ts:setting name="Floating Point Unit" type="boolean" access="visible">
+            <ts:value>0</ts:value>
+          </ts:setting>
+          <ts:setting name="floating-point-precision" type="string" access="visible">
+            <ts:value/>
+          </ts:setting>
+          <ts:setting name="embedded-floating-point-unit" type="boolean" access="visible">
+            <ts:value>0</ts:value>
+          </ts:setting>
+          <ts:setting name="single-precision-mode" type="boolean" access="visible">
+            <ts:value>0</ts:value>
+          </ts:setting>
+          <ts:setting name="memory-barrier" type="boolean" access="visible">
+            <ts:value>0</ts:value>
+          </ts:setting>
+          <ts:setting name="generate-div" type="boolean" access="visible">
+            <ts:value>0</ts:value>
+          </ts:setting>
+          <ts:setting name="atomic-read-write-64-bit" type="boolean" access="visible">
+            <ts:value>0</ts:value>
+          </ts:setting>
+          <ts:setting name="load-store-register-exclusive" type="boolean" access="visible">
+            <ts:value>0</ts:value>
+          </ts:setting>
+          <ts:setting name="memory-allocation-callback" type="string" access="visible">
+            <ts:value>{740C7E21-3959-4802-A876-8B905E6671C1}</ts:value>
+          </ts:setting>
+          <ts:setting name="codegenerator-guid" type="string" access="visible">
+            <ts:value>{901DECDD-9EB4-4a5b-951F-42FB21B27718}</ts:value>
+          </ts:setting>
+          <ts:setting name="backend-guid" type="string" access="visible">
+            <ts:value>{E08C90CC-88B2-46a3-8363-4B2EC483F27E}</ts:value>
+          </ts:setting>
+        </ts:section>
+        <ts:section name="visualization">
+          <ts:section name="targetsupport">
+            <ts:setting name="targetvisualization" type="boolean" access="visible">
+              <ts:value>0</ts:value>
+            </ts:setting>
+            <ts:setting name="targetvisualization_insertbydefault" type="boolean" access="visible">
+              <ts:value>0</ts:value>
+            </ts:setting>
+          </ts:section>
+        </ts:section>
+        <ts:section name="deviceconfiguration">
+          <ts:setting name="RemoveAlwaysUpdateInBusTask" type="boolean" access="visible">
+            <ts:value>1</ts:value>
+          </ts:setting>
+        </ts:section>
+      </ts:TargetSettings>
+    </ExtendedSettings>
+    <Connector moduleType="256" interface="Common.PCI" role="parent" explicit="false">
+      <Var/>
+    </Connector>
+  </Device>
+</DeviceDescription>

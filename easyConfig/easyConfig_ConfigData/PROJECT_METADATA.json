@@ -1,0 +1,14 @@
+{
+  "projectUUID" : "2b652b1c-1fb8-4942-b8bd-c9aa7b05d984",
+  "pverPath" : "/app/easyConfig/input/40.ml300-bs.rts/FSP_PVER/",
+  "easyConfigVersion" : "3.17.0",
+  "pverVersion" : "BSW2003_40NM; 21",
+  "target" : "RC27-18/40",
+  "bodasBaseline" : "v01.30-bs",
+  "userId" : "66e6c216-1e42-4ccf-9543-d4c5c9ac475e",
+  "workflow" : "40.ml300-bs.rts",
+  "pid" : "2b652b1c-1fb8-4942-b8bd-c9aa7b05d984",
+  "bpid" : "7051d019-c222-4ccf-85d2-80014ba9450e",
+  "name" : "Hello_World",
+  "ptype" : "DERIVED"
+}

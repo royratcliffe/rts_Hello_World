@@ -12,3 +12,27 @@
 # tread these files as binaries
 *.meta -text -diff
 *.object -text -diff
+
+# Text formats staged in this repository
+.gitignore text eol=crlf
+*.a2l text eol=crlf
+*.bat text eol=crlf
+*.bxmlmodel text eol=crlf
+*.cfg text eol=crlf
+*.ini text eol=crlf
+*.json text eol=crlf
+*.log text eol=crlf
+*.py text eol=crlf
+*.txt text eol=crlf
+*.xml text eol=crlf
+
+# Binary formats staged in this repository
+*.chm -text -diff
+*.dll -text -diff
+*.exe -text -diff
+*.hex -text -diff
+*.project -text -diff
+*.library -text -diff
+*.package -text -diff
+*.pdf -text -diff
+*.sig -text -diff

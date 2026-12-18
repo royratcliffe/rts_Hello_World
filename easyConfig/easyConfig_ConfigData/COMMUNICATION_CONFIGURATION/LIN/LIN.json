@@ -1,0 +1,10 @@
+{
+  "projectUUID" : "2b652b1c-1fb8-4942-b8bd-c9aa7b05d984",
+  "linScheduleTables" : [ ],
+  "linSignalTypes" : [ ],
+  "linChannels" : [ {
+    "name" : "LIN_1",
+    "channelId" : "25c45a96-07f8-4b82-99f7-b9ab1ae3954f",
+    "nodes" : [ ]
+  } ]
+}

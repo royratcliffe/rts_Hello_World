@@ -1,0 +1,8 @@
+{
+  "projectUUID" : "2b652b1c-1fb8-4942-b8bd-c9aa7b05d984",
+  "name" : "ISOBUS",
+  "numberOfControllerApplications" : 0,
+  "j1939SafetyEnabled" : false,
+  "cycleTime" : "10",
+  "controllerApplications" : [ ]
+}
