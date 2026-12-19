@@ -9,7 +9,7 @@ process when the window closes.
 Run from the repository root with:
 
 ```powershell
-dotnet run --project tools\BDS_Flashing_Tool\FlashingToolGui\BdsFlashingGui.fsproj
+dotnet run --project tools\BDS_Flashing_Tool_2.1.0\FlashingToolGui\BdsFlashingGui.fsproj
 ```
 
 The GUI detects the tool folder by searching upwards from its executable
