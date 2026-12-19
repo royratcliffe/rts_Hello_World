@@ -26,3 +26,10 @@ project/**/*.theirs
 
 # Ignore .apsession
 .apsession
+
+# Ignore .NET build outputs
+**/[Bb]in/
+**/[Oo]bj/
+
+# Ignore flashing-tool debug output
+**/Debug_Logs.txt
