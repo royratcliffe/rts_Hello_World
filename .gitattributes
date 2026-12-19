@@ -15,13 +15,17 @@
 
 # Text formats staged in this repository
 .gitignore text eol=crlf
+.gitattributes text eol=crlf
 *.a2l text eol=crlf
 *.bat text eol=crlf
 *.bxmlmodel text eol=crlf
 *.cfg text eol=crlf
+*.fs text eol=crlf
+*.fsproj text eol=crlf
 *.ini text eol=crlf
 *.json text eol=crlf
 *.log text eol=crlf
+*.md text eol=crlf
 *.py text eol=crlf
 *.txt text eol=crlf
 *.xml text eol=crlf
@@ -35,4 +39,5 @@
 *.library -text -diff
 *.package -text -diff
 *.pdf -text -diff
+*.pdb -text -diff
 *.sig -text -diff
