@@ -33,3 +33,7 @@ project/**/*.theirs
 
 # Ignore flashing-tool debug output
 **/Debug_Logs.txt
+
+# Ignore CODESYS generated files
+*.precompilecache
+*.opt
