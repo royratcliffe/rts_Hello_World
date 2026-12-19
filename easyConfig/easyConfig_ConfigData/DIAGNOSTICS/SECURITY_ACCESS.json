@@ -13,22 +13,22 @@
     "numAttDelay" : 3,
     "numAttLock" : 10,
     "usePort" : "USE_SYNCH_FNC",
-    "sessionRefs" : [ "DEFAULT_SESSION", "PROGRAMMING_SESSION", "EXTENDED_DIAGNOSTIC_SESSION", "SAFETY_SYSTEM_DIAGNOSTIC_SESSION", "EOL_SESSION" ],
+    "sessionRefs" : [ "DEFAULT_SESSION", "EOL_SESSION", "EXTENDED_DIAGNOSTIC_SESSION", "PROGRAMMING_SESSION", "SAFETY_SYSTEM_DIAGNOSTIC_SESSION" ],
     "services" : [ {
       "name" : "ECUReset",
-      "addServiceIndicator" : false
+      "addServiceIndicator" : true
     }, {
       "name" : "CommunicationControl",
-      "addServiceIndicator" : false
+      "addServiceIndicator" : true
     }, {
       "name" : "ControlDTCSetting",
-      "addServiceIndicator" : false
+      "addServiceIndicator" : true
     }, {
       "name" : "ClearDiagnosticInformation",
-      "addServiceIndicator" : false
+      "addServiceIndicator" : true
     }, {
       "name" : "RoutineControl",
-      "addServiceIndicator" : false
+      "addServiceIndicator" : true
     } ]
   }, {
     "blockId" : "84831d2f-1e36-48ce-a9b3-e89b34e98c3a",
@@ -49,16 +49,16 @@
       "addServiceIndicator" : true
     }, {
       "name" : "CommunicationControl",
-      "addServiceIndicator" : false
+      "addServiceIndicator" : true
     }, {
       "name" : "ControlDTCSetting",
-      "addServiceIndicator" : false
+      "addServiceIndicator" : true
     }, {
       "name" : "ClearDiagnosticInformation",
-      "addServiceIndicator" : false
+      "addServiceIndicator" : true
     }, {
       "name" : "RoutineControl",
-      "addServiceIndicator" : false
+      "addServiceIndicator" : true
     } ]
   }, {
     "blockId" : "38e814cb-aad0-45ab-a544-6199c150113c",
@@ -79,16 +79,16 @@
       "addServiceIndicator" : true
     }, {
       "name" : "CommunicationControl",
-      "addServiceIndicator" : false
+      "addServiceIndicator" : true
     }, {
       "name" : "ControlDTCSetting",
-      "addServiceIndicator" : false
+      "addServiceIndicator" : true
     }, {
       "name" : "ClearDiagnosticInformation",
-      "addServiceIndicator" : false
+      "addServiceIndicator" : true
     }, {
       "name" : "RoutineControl",
-      "addServiceIndicator" : false
+      "addServiceIndicator" : true
     } ]
   } ],
   "securityManager" : [ {

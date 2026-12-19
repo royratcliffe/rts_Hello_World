@@ -199,7 +199,23 @@
             <USINT />
           </type>
         </variable>
-        <variable name="PduRConf_PduRSrcPdu_UdsOnCan_FctExtdidRx_CanTp2PduR_Src">
+        <variable name="PduRConf_PduRSrcPdu_UDS_Custom1_FctRxExtdId_CanTp2PduR_Src">
+          <initialValue>
+            <simpleValue value="1" />
+          </initialValue>
+          <type>
+            <USINT />
+          </type>
+        </variable>
+        <variable name="PduRConf_PduRDestPdu_UDS_Custom1_FctRxPdur2Cantp_dest">
+          <initialValue>
+            <simpleValue value="1" />
+          </initialValue>
+          <type>
+            <USINT />
+          </type>
+        </variable>
+        <variable name="PduRConf_PduRSrcPdu_UDS_Custom1PRxExtdId_CanTp2PduR_Src">
           <initialValue>
             <simpleValue value="0" />
           </initialValue>
@@ -207,23 +223,7 @@
             <USINT />
           </type>
         </variable>
-        <variable name="PduRConf_PduRDestPdu_UdsOnCan_FctExtdidRx_PduR2Dcm_Dest">
-          <initialValue>
-            <simpleValue value="1" />
-          </initialValue>
-          <type>
-            <USINT />
-          </type>
-        </variable>
-        <variable name="PduRConf_PduRSrcPdu_UdsOnCan_PhyRxExtdId_CanTp2PduR_Src">
-          <initialValue>
-            <simpleValue value="1" />
-          </initialValue>
-          <type>
-            <USINT />
-          </type>
-        </variable>
-        <variable name="PduRConf_PduRDestPdu_UdsOnCan_PhyRxExtdId_PduR2Dcm_Dest">
+        <variable name="PduRConf_PduRDestPdu_UDS_Custom1_RxPdur2Cantp_dest">
           <initialValue>
             <simpleValue value="2" />
           </initialValue>
@@ -231,7 +231,7 @@
             <USINT />
           </type>
         </variable>
-        <variable name="PduRConf_PduRSrcPdu_UdsOnCan_PhyTxExtdId_Dcm2PduR_Src">
+        <variable name="PduRConf_PduRSrcPdu_UDS_Custom1PTxExtdId_CanTp2PduR_Src">
           <initialValue>
             <simpleValue value="1" />
           </initialValue>
@@ -239,9 +239,57 @@
             <USINT />
           </type>
         </variable>
-        <variable name="PduRConf_PduRDestPdu_UdsOnCan_PhyTxExtdId_PduR2CanTp_Dest">
+        <variable name="PduRConf_PduRDestPdu_UDS_Custom1_TxPdur2Cantp_dest">
           <initialValue>
             <simpleValue value="0" />
+          </initialValue>
+          <type>
+            <USINT />
+          </type>
+        </variable>
+        <variable name="PduRConf_PduRSrcPdu_UdsOnCan_FctExtdidRx_CanTp2PduR_Src">
+          <initialValue>
+            <simpleValue value="2" />
+          </initialValue>
+          <type>
+            <USINT />
+          </type>
+        </variable>
+        <variable name="PduRConf_PduRDestPdu_UdsOnCan_FctExtdidRx_PduR2Dcm_Dest">
+          <initialValue>
+            <simpleValue value="3" />
+          </initialValue>
+          <type>
+            <USINT />
+          </type>
+        </variable>
+        <variable name="PduRConf_PduRSrcPdu_UdsOnCan_PhyRxExtdId_CanTp2PduR_Src">
+          <initialValue>
+            <simpleValue value="3" />
+          </initialValue>
+          <type>
+            <USINT />
+          </type>
+        </variable>
+        <variable name="PduRConf_PduRDestPdu_UdsOnCan_PhyRxExtdId_PduR2Dcm_Dest">
+          <initialValue>
+            <simpleValue value="4" />
+          </initialValue>
+          <type>
+            <USINT />
+          </type>
+        </variable>
+        <variable name="PduRConf_PduRSrcPdu_UdsOnCan_PhyTxExtdId_Dcm2PduR_Src">
+          <initialValue>
+            <simpleValue value="2" />
+          </initialValue>
+          <type>
+            <USINT />
+          </type>
+        </variable>
+        <variable name="PduRConf_PduRDestPdu_UdsOnCan_PhyTxExtdId_PduR2CanTp_Dest">
+          <initialValue>
+            <simpleValue value="1" />
           </initialValue>
           <type>
             <USINT />
@@ -777,7 +825,7 @@
         </variable>
         <addData>
           <data name="http://www.3s-software.com/plcopenxml/objectid" handleUnknown="discard">
-            <ObjectId>0ee99d70-195f-4711-978f-d3479d723dbf</ObjectId>
+            <ObjectId>b295ad8e-a4fe-49af-8df8-c90c830f133c</ObjectId>
           </data>
         </addData>
       </globalVars>
@@ -785,7 +833,7 @@
     <data name="http://www.3s-software.com/plcopenxml/projectstructure" handleUnknown="discard">
       <ProjectStructure>
         <Folder Name="Lin_CanSignals_easyConfig">
-          <Object Name="GVL_linCanSignals_easyConfig" ObjectId="0ee99d70-195f-4711-978f-d3479d723dbf" />
+          <Object Name="GVL_linCanSignals_easyConfig" ObjectId="b295ad8e-a4fe-49af-8df8-c90c830f133c" />
         </Folder>
       </ProjectStructure>
     </data>

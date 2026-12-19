@@ -1,6 +1,6 @@
 
 Import & Merging Process has been initialized  
-DATE :2026-12-17 21:51:08
+DATE :2026-12-18 20:42:26
 
 Package : IMPORT_MERGE_WS
 ##################################################################
@@ -13,7 +13,7 @@ bds_rts_ec.xml
 03_CommunicationConfiguration.json
 04_SystemConfiguration.json
 05_UDSConfiguration.json
-Rc40_codesys_18_12_2026_09_49.xml
+Rc40_codesys_19_12_2026_08_40.xml
 info.txt
 input.zip
 bds_rts_ec.xml
@@ -24,7 +24,7 @@ bodas.bxmlmodel
 03_CommunicationConfiguration.json
 04_SystemConfiguration.json
 05_UDSConfiguration.json
-Rc40_codesys_18_12_2026_09_49.xml
+Rc40_codesys_19_12_2026_08_40.xml
 info.txt
 
 Importing contents of package to PVER (legacy) [3.2] 

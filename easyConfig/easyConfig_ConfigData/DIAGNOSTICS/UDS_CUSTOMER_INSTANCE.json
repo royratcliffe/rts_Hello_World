@@ -1,4 +1,14 @@
 {
   "projectUUID" : "2b652b1c-1fb8-4942-b8bd-c9aa7b05d984",
-  "customUDSBlocks" : [ ]
+  "customUDSBlocks" : [ {
+    "customUDSBlockId" : "535ee998-3242-489f-a998-da525ad12a4a",
+    "name" : "UDS_Custom1",
+    "canIdLength" : "29",
+    "canIdType" : "Standard",
+    "canIdRx" : "0x18DA01FB",
+    "canIdTx" : "0x18DAFB01",
+    "funcCanIdRx" : "0x18DBFFFB",
+    "canChannelRef" : "CAN_3",
+    "protocol" : "CAN 2.0B"
+  } ]
 }
