@@ -111,6 +111,21 @@
                   "QualifiedOnly": "(bool)False",
                   "LinkAllContent": "(bool)False"
                 }
+              },
+              {
+                "@Type": "51a11660",
+                "@Value": {
+                  "Optional": "(bool)False",
+                  "Params": null,
+                  "Name": "(string)Hello_World_easyConfig, 2026.1219.840.54 (BODAS)",
+                  "Id": "(long)2274186859",
+                  "Namespace": "(string)easyConfig",
+                  "SystemLibrary": "(bool)False",
+                  "HideWhenReferencedAsDependency": "(bool)False",
+                  "PublishSymbolsInContainer": "(bool)False",
+                  "QualifiedOnly": "(bool)False",
+                  "LinkAllContent": "(bool)False"
+                }
               }
             ]
           },

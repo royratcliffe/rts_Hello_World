@@ -42,7 +42,7 @@
               "TextDocument": {
                 "@Type": "f3878285",
                 "@Value": {
-                  "TextBlobForSerialisation": "(string)Uuid_fb.SetVersion(1, 1);\nUuid_fb();\nerr_u16 := bds_can_sendData(bds_can_Chnl_te.BDS_CAN_1_D, 16#123456, BDS_CAN_EXD_DU8, 2, ADR(data_au8[0]));\nerr_u16 := bds_can_sendData(bds_can_Chnl_te.BDS_CAN_2_D, 16#123456, BDS_CAN_EXD_DU8, 2, ADR(data_au8[0]));\nerr_u16 := bds_can_sendData(bds_can_Chnl_te.BDS_CAN_3_D, 16#123456, BDS_CAN_EXD_DU8, 2, ADR(data_au8[0]));\nerr_u16 := bds_can_sendData(bds_can_Chnl_te.BDS_CAN_4_D, 16#123456, BDS_CAN_EXD_DU8, 2, ADR(data_au8[0]));\n",
+                  "TextBlobForSerialisation": "(string)UdsUUID_fb.SetVersion(1, 1);\nUdsUUID_fb();\nu8 := u8 + 1;\n\nIF u8 = 0 THEN\n\terr_u16 := bds_can_sendData(bds_can_Chnl_te.BDS_CAN_1_D, 16#123456, BDS_CAN_EXD_DU8, 2, ADR(data_au8[0]));\n\terr_u16 := bds_can_sendData(bds_can_Chnl_te.BDS_CAN_2_D, 16#123456, BDS_CAN_EXD_DU8, 2, ADR(data_au8[0]));\n\terr_u16 := bds_can_sendData(bds_can_Chnl_te.BDS_CAN_3_D, 16#123456, BDS_CAN_EXD_DU8, 2, ADR(data_au8[0]));\n\terr_u16 := bds_can_sendData(bds_can_Chnl_te.BDS_CAN_4_D, 16#123456, BDS_CAN_EXD_DU8, 2, ADR(data_au8[0]));\nEND_IF\n",
                   "LineInfoPersistence": "(string)7003775a-9a72-438f-a546-0a8041aa1b09_Impl_LineIds"
                 }
               }
@@ -54,13 +54,13 @@
               "TextDocument": {
                 "@Type": "f3878285",
                 "@Value": {
-                  "TextBlobForSerialisation": "(string)PROGRAM PLC_PRG\nVAR\n\tdata_au8 : ARRAY[0..7] OF USINT;\n\terr_u16  : UINT;\nEND_VAR\nVAR\n\tUuid_fb : Uuid;\nEND_VAR\n",
+                  "TextBlobForSerialisation": "(string)PROGRAM PLC_PRG\nVAR\n\tdata_au8 : ARRAY[0..7] OF USINT;\n\terr_u16  : UINT;\n\tu8       : USINT;\nEND_VAR\nVAR\n\tUdsUUID_fb : UdsUUID;\nEND_VAR\n",
                   "LineInfoPersistence": "(string)7003775a-9a72-438f-a546-0a8041aa1b09_Decl_LineIds"
                 }
               }
             }
           },
-          "UniqueIdGenerator": "(string)124",
+          "UniqueIdGenerator": "(string)168",
           "POULevel": {
             "@Type": "8e575c5b:Enum",
             "@Value": "Standard"

@@ -1,0 +1,89 @@
+{
+  "payload": {
+    "meta": {
+      "Graph": {
+        "@Type": "81297157",
+        "@Value": {
+          "Guid": "(Guid)11d59d26-61d9-47e3-89e3-6486e7544c69",
+          "ParentGuid": "(Guid)9a6c41e1-0bbe-4d60-bb41-112eeaa1a20c",
+          "Name": "(string)UdsUUID",
+          "Properties": {
+            "@Type": "2c41fa04:IDictionary",
+            "@Value": {}
+          },
+          "TypeGuid": "(Guid)6f9dac99-8de1-4efc-8465-68ac443b7d08",
+          "EmbeddedTypeGuids": {
+            "@Type": "[Guid]",
+            "@Value": [
+              "(Guid)a9ed5b7e-75c5-4651-af16-d2c27e98cb94",
+              "(Guid)3b83b776-fb25-43b8-99f2-3c507c9143fc"
+            ]
+          }
+        }
+      },
+      "TypeInfos": {
+        "2c41fa04": "{2c41fa04-1834-41c1-816e-303c7aa2c05b}",
+        "81297157": "{81297157-7ec9-45ce-845e-84cab2b88ade}",
+        "Guid": "System.Guid",
+        "string": "System.String"
+      }
+    },
+    "object": {
+      "Graph": {
+        "@Type": "6f9dac99",
+        "@Value": {
+          "SpecialFunc": {
+            "@Type": "0db3d7bb:Enum",
+            "@Value": "None"
+          },
+          "Implementation": {
+            "@Type": "3b83b776",
+            "@Value": {
+              "TextDocument": {
+                "@Type": "f3878285",
+                "@Value": {
+                  "TextBlobForSerialisation": "(string)(* bds_uds_setUUID sets the UUID used for ODX identification through UDS\n   data identifier 16#F19E. The API accepts a pointer to the bytes and a\n   length of up to 18 bytes; call it once during application setup, from\n   a trusted partition. Check result_u8: 16#00 means success; 16#01\n   means the pointer is invalid. The byte values above are\n   examples—replace them with your assigned UUID data. *)\nIF NOT set_l THEN\n\tresult_u8 := bds_uds_setUUID(ADR(data_au8[LOWER_BOUND(data_au8, 1)]), 18);\n\tset_l     := TRUE;\nEND_IF\n",
+                  "LineInfoPersistence": "(string)11d59d26-61d9-47e3-89e3-6486e7544c69_Impl_LineIds"
+                }
+              }
+            }
+          },
+          "Interface": {
+            "@Type": "a9ed5b7e",
+            "@Value": {
+              "TextDocument": {
+                "@Type": "f3878285",
+                "@Value": {
+                  "TextBlobForSerialisation": "(string)FUNCTION_BLOCK UdsUUID\nVAR_INPUT\nEND_VAR\nVAR_OUTPUT\n\tresult_u8 : USINT;\nEND_VAR\nVAR\n\tset_l          : BOOL                  := FALSE;\n\tdata_au8 : ARRAY[0..17] OF USINT := [16#01,\n\t\t                                       16#23,\n\t\t                                       16#45,\n\t\t                                       16#67,\n\t\t                                       16#89,\n\t\t                                       16#AB,\n\t\t                                       16#CD,\n\t\t                                       16#EF,\n\t\t                                       16#01,\n\t\t                                       16#23,\n\t\t                                       16#45,\n\t\t                                       16#67,\n\t\t                                       16#89,\n\t\t                                       16#AB,\n\t\t                                       16#CD,\n\t\t                                       16#EF,\n\t\t                                       16#00,\n\t\t                                       16#01];\nEND_VAR\n",
+                  "LineInfoPersistence": "(string)11d59d26-61d9-47e3-89e3-6486e7544c69_Decl_LineIds"
+                }
+              }
+            }
+          },
+          "UniqueIdGenerator": "(string)421",
+          "POULevel": {
+            "@Type": "8e575c5b:Enum",
+            "@Value": "Standard"
+          },
+          "ChildObjectGuids": {
+            "@Type": "ArrayList:IList",
+            "@Value": []
+          },
+          "AddAttributeSubsequent": "(bool)False"
+        }
+      },
+      "TypeInfos": {
+        "0db3d7bb": "{0db3d7bb-cde0-4416-9a7b-ce49a0124323}",
+        "3b83b776": "{3b83b776-fb25-43b8-99f2-3c507c9143fc}",
+        "6f9dac99": "{6f9dac99-8de1-4efc-8465-68ac443b7d08}",
+        "8e575c5b": "{8e575c5b-1d37-49c6-941b-5c0ec7874787}",
+        "a9ed5b7e": "{a9ed5b7e-75c5-4651-af16-d2c27e98cb94}",
+        "ArrayList": "System.Collections.ArrayList",
+        "bool": "System.Boolean",
+        "f3878285": "{f3878285-8e4f-490b-bb1b-9acbb7eb04db}",
+        "string": "System.String"
+      }
+    }
+  },
+  "FormatVersion": "1.0"
+}
