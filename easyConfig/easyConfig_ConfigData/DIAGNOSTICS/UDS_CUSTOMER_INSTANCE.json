@@ -5,8 +5,8 @@
     "name" : "UDS_Custom1",
     "canIdLength" : "29",
     "canIdType" : "Standard",
-    "canIdRx" : "0x18DA01FB",
-    "canIdTx" : "0x18DAFB01",
+    "canIdRx" : "0x18DA03FB",
+    "canIdTx" : "0x18DAFB03",
     "funcCanIdRx" : "0x18DBFFFB",
     "canChannelRef" : "CAN_3",
     "protocol" : "CAN 2.0B"

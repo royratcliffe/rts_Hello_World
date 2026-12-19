@@ -825,7 +825,7 @@
         </variable>
         <addData>
           <data name="http://www.3s-software.com/plcopenxml/objectid" handleUnknown="discard">
-            <ObjectId>b295ad8e-a4fe-49af-8df8-c90c830f133c</ObjectId>
+            <ObjectId>a9f63481-0280-47b2-be93-4f59da27f0ad</ObjectId>
           </data>
         </addData>
       </globalVars>
@@ -833,7 +833,7 @@
     <data name="http://www.3s-software.com/plcopenxml/projectstructure" handleUnknown="discard">
       <ProjectStructure>
         <Folder Name="Lin_CanSignals_easyConfig">
-          <Object Name="GVL_linCanSignals_easyConfig" ObjectId="b295ad8e-a4fe-49af-8df8-c90c830f133c" />
+          <Object Name="GVL_linCanSignals_easyConfig" ObjectId="a9f63481-0280-47b2-be93-4f59da27f0ad" />
         </Folder>
       </ProjectStructure>
     </data>
