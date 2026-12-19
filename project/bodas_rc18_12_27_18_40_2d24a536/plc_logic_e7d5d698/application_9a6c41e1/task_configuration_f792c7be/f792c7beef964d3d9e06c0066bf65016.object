@@ -1,1 +1,97 @@
-﻿{"payload":{"meta":{"Graph":{"@Type":"81297157","@Value":{"Guid":"(Guid)f792c7be-ef96-4d3d-9e06-c0066bf65016","ParentGuid":"(Guid)9a6c41e1-0bbe-4d60-bb41-112eeaa1a20c","Name":"(string)Task Configuration","Properties":{"@Type":"2c41fa04:IDictionary","@Value":{}},"TypeGuid":"(Guid)ae1de277-a207-4a28-9efb-456c06bd52f3","EmbeddedTypeGuids":null}},"TypeInfos":{"2c41fa04":"{2c41fa04-1834-41c1-816e-303c7aa2c05b}","81297157":"{81297157-7ec9-45ce-845e-84cab2b88ade}","Guid":"System.Guid","string":"System.String"}},"object":{"Graph":{"@Type":"ae1de277","@Value":{"StackSize":"(uint)0","UseConfigurableStackSize":"(bool)False","TaskConfigurationList":{"@Type":"75fc8bb3:IList","@Value":[]},"SystemEventList":{"@Type":"7be1d5a4:IList","@Value":[]},"ExternalEventList":null,"enum_guid":"(Guid)59273795-502b-515d-bb01-c4bc12afe4df","jitter_distribution_guid":"(Guid)c41b1ede-fe54-5247-9766-8ebdbe2cc875","task_struct_guid":"(Guid)fa716b7d-b728-529c-b958-b5eab8876d2d","task_config_info_guid":"(Guid)b5f34786-f4c4-55da-9c0a-c24bc29f9568","task_global_vars_guid":"(Guid)895d2b04-1f0d-5eeb-b06f-bb7606a51c82","setup_call_pou_guid":"(Guid)55c1102e-515b-53b9-9817-182fa0217361","sys_setup_pou_guid":"(Guid)fe1f5912-1e24-565d-9e59-63cbc82b3012","profiler_global_vars_guid":"(Guid)e2c012da-9491-59a5-816f-e453ad4179e0","profiler_init_code_guid":"(Guid)91490305-60c8-5d7e-b68f-3bc22cee5b50","profiler_cycle_code_guid":"(Guid)9fab737a-f403-5208-a686-a0dbff3e0c7c","profiler_fb_guid":"(Guid)eacab446-b463-5cca-88bd-9df6376f6c84","profiler_method_reset_guid":"(Guid)4e9842a7-5e53-5787-a021-e125f49eccbe","profiler_method_starttiming_guid":"(Guid)5d2c2e83-fde2-56a3-8003-0970ac631304","profiler_method_stoptiming_guid":"(Guid)0adc3bb1-e80d-5c8d-9166-88fdb3983ba9","profiler_iectaskgetprofiling_guid":"(Guid)ada7e8a6-43a3-59f2-aecb-b2dc00fbadfb","alSysEventList":null,"alTaskGroups":{"@Type":"[]","@Value":[{"@Type":"609a42d4","@Value":{"Groupname":"(string)IEC-Tasks","Core":"(int)-2","DefaultGroup":"(bool)True","Editable":"(bool)False"}}]},"sysevents_global_vars_guid":"(Guid)075f8606-c081-5afd-be57-70721debab0f","sysevents_functionsblock_guid":"(Guid)f202d5e9-1797-53bc-ae8b-580720f638a7","sysevents_fbinit_method_guid":"(Guid)7a92c753-bb8a-536a-a9ca-934893758308","sysevents_fbexit_method_guid":"(Guid)ab1e1aad-0a54-5757-b6c3-b6a79a89a3d5","sysevents_eventcallback_method_guid":"(Guid)0276658f-bdb5-58d4-b29d-311aea731d37","sysevents_resetget_property_guid":"(Guid)06d92720-945a-5f3d-a1f9-83182d818cfa","parent_tasks":{"@Type":"[Guid]","@Value":[]},"device_app":"(Guid)00000000-0000-0000-0000-000000000000"}},"TypeInfos":{"609a42d4":"{609a42d4-f974-4041-8548-f80e229ca5ed}","75fc8bb3":"{75fc8bb3-c744-4e99-b6eb-bb2796e19500}","7be1d5a4":"{7be1d5a4-d68c-4bc6-a7e5-e42a0ab42a09}","ae1de277":"{ae1de277-a207-4a28-9efb-456c06bd52f3}","bool":"System.Boolean","Guid":"System.Guid","int":"System.Int32","string":"System.String","uint":"System.UInt32"}}},"FormatVersion":"1.0"}
+{
+  "payload": {
+    "meta": {
+      "Graph": {
+        "@Type": "81297157",
+        "@Value": {
+          "Guid": "(Guid)f792c7be-ef96-4d3d-9e06-c0066bf65016",
+          "ParentGuid": "(Guid)9a6c41e1-0bbe-4d60-bb41-112eeaa1a20c",
+          "Name": "(string)Task Configuration",
+          "Properties": {
+            "@Type": "2c41fa04:IDictionary",
+            "@Value": {}
+          },
+          "TypeGuid": "(Guid)ae1de277-a207-4a28-9efb-456c06bd52f3",
+          "EmbeddedTypeGuids": null
+        }
+      },
+      "TypeInfos": {
+        "2c41fa04": "{2c41fa04-1834-41c1-816e-303c7aa2c05b}",
+        "81297157": "{81297157-7ec9-45ce-845e-84cab2b88ade}",
+        "Guid": "System.Guid",
+        "string": "System.String"
+      }
+    },
+    "object": {
+      "Graph": {
+        "@Type": "ae1de277",
+        "@Value": {
+          "StackSize": "(uint)0",
+          "UseConfigurableStackSize": "(bool)False",
+          "TaskConfigurationList": {
+            "@Type": "75fc8bb3:IList",
+            "@Value": []
+          },
+          "SystemEventList": {
+            "@Type": "7be1d5a4:IList",
+            "@Value": []
+          },
+          "ExternalEventList": null,
+          "enum_guid": "(Guid)59273795-502b-515d-bb01-c4bc12afe4df",
+          "jitter_distribution_guid": "(Guid)c41b1ede-fe54-5247-9766-8ebdbe2cc875",
+          "task_struct_guid": "(Guid)fa716b7d-b728-529c-b958-b5eab8876d2d",
+          "task_config_info_guid": "(Guid)b5f34786-f4c4-55da-9c0a-c24bc29f9568",
+          "task_global_vars_guid": "(Guid)895d2b04-1f0d-5eeb-b06f-bb7606a51c82",
+          "setup_call_pou_guid": "(Guid)55c1102e-515b-53b9-9817-182fa0217361",
+          "sys_setup_pou_guid": "(Guid)fe1f5912-1e24-565d-9e59-63cbc82b3012",
+          "profiler_global_vars_guid": "(Guid)e2c012da-9491-59a5-816f-e453ad4179e0",
+          "profiler_init_code_guid": "(Guid)91490305-60c8-5d7e-b68f-3bc22cee5b50",
+          "profiler_cycle_code_guid": "(Guid)9fab737a-f403-5208-a686-a0dbff3e0c7c",
+          "profiler_fb_guid": "(Guid)eacab446-b463-5cca-88bd-9df6376f6c84",
+          "profiler_method_reset_guid": "(Guid)4e9842a7-5e53-5787-a021-e125f49eccbe",
+          "profiler_method_starttiming_guid": "(Guid)5d2c2e83-fde2-56a3-8003-0970ac631304",
+          "profiler_method_stoptiming_guid": "(Guid)0adc3bb1-e80d-5c8d-9166-88fdb3983ba9",
+          "profiler_iectaskgetprofiling_guid": "(Guid)ada7e8a6-43a3-59f2-aecb-b2dc00fbadfb",
+          "alSysEventList": null,
+          "alTaskGroups": {
+            "@Type": "[]",
+            "@Value": [
+              {
+                "@Type": "609a42d4",
+                "@Value": {
+                  "Groupname": "(string)IEC-Tasks",
+                  "Core": "(int)-2",
+                  "DefaultGroup": "(bool)True",
+                  "Editable": "(bool)False"
+                }
+              }
+            ]
+          },
+          "sysevents_global_vars_guid": "(Guid)075f8606-c081-5afd-be57-70721debab0f",
+          "sysevents_functionsblock_guid": "(Guid)f202d5e9-1797-53bc-ae8b-580720f638a7",
+          "sysevents_fbinit_method_guid": "(Guid)7a92c753-bb8a-536a-a9ca-934893758308",
+          "sysevents_fbexit_method_guid": "(Guid)ab1e1aad-0a54-5757-b6c3-b6a79a89a3d5",
+          "sysevents_eventcallback_method_guid": "(Guid)0276658f-bdb5-58d4-b29d-311aea731d37",
+          "sysevents_resetget_property_guid": "(Guid)06d92720-945a-5f3d-a1f9-83182d818cfa",
+          "parent_tasks": {
+            "@Type": "[Guid]",
+            "@Value": []
+          },
+          "device_app": "(Guid)00000000-0000-0000-0000-000000000000"
+        }
+      },
+      "TypeInfos": {
+        "609a42d4": "{609a42d4-f974-4041-8548-f80e229ca5ed}",
+        "75fc8bb3": "{75fc8bb3-c744-4e99-b6eb-bb2796e19500}",
+        "7be1d5a4": "{7be1d5a4-d68c-4bc6-a7e5-e42a0ab42a09}",
+        "ae1de277": "{ae1de277-a207-4a28-9efb-456c06bd52f3}",
+        "bool": "System.Boolean",
+        "Guid": "System.Guid",
+        "int": "System.Int32",
+        "string": "System.String",
+        "uint": "System.UInt32"
+      }
+    }
+  },
+  "FormatVersion": "1.0"
+}
