@@ -1,0 +1,71 @@
+{
+  "payload": {
+    "meta": {
+      "Graph": {
+        "@Type": "81297157",
+        "@Value": {
+          "Guid": "(Guid)439ba59a-acd3-4773-b6e3-db71e10cdf4d",
+          "ParentGuid": "(Guid)209bf80b-aa15-49a2-a14d-59f4e6e08274",
+          "Name": "(string)CanRxCallback",
+          "Properties": {
+            "@Type": "2c41fa04:IDictionary",
+            "@Value": {}
+          },
+          "TypeGuid": "(Guid)f8a58466-d7f6-439f-bbb8-d4600e41d099",
+          "EmbeddedTypeGuids": {
+            "@Type": "[Guid]",
+            "@Value": [
+              "(Guid)a9ed5b7e-75c5-4651-af16-d2c27e98cb94",
+              "(Guid)3b83b776-fb25-43b8-99f2-3c507c9143fc"
+            ]
+          }
+        }
+      },
+      "TypeInfos": {
+        "2c41fa04": "{2c41fa04-1834-41c1-816e-303c7aa2c05b}",
+        "81297157": "{81297157-7ec9-45ce-845e-84cab2b88ade}",
+        "Guid": "System.Guid",
+        "string": "System.String"
+      }
+    },
+    "object": {
+      "Graph": {
+        "@Type": "f8a58466",
+        "@Value": {
+          "Implementation": {
+            "@Type": "3b83b776",
+            "@Value": {
+              "TextDocument": {
+                "@Type": "f3878285",
+                "@Value": {
+                  "TextBlobForSerialisation": "(string)IF format_u8 <> BDS_CAN_EXD_DU8 OR numBytes_u8 <> 8 THEN\n\tRETURN;\nEND_IF\n\nIF NOT RC4X.can_chnlOrdinal(chnl_e, ordinal_u8 => chnl_u8) THEN\n\tRETURN;\nEND_IF\n\nIF NOT pgIt_fb.Rx(TO_INT(chnl_u8)) THEN\n\tRETURN;\nEND_IF\n\n(* Pre-load the message structure up-front.\n   It might get reused if a parameter group fails to decode.\n   Multiple groups can exist, albeit with different sources addresss on the same bus. *)\nmessage_s.udArbitrationId := id_u32;\n\nFOR s32 := 0 TO 7 DO\n\tmessage_s.abData[s32] := data_pau8[s32];\nEND_FOR\n\npgn_u32 := SAEJ1939.ID_TO_PGN(id_u32);\n\nWHILE pgIt_fb.HasNext DO\n\tpg_pfb := pgIt_fb.Next();\n\n\t(* This is just for static analysis.\n\t   Logically, if the iterator has a next, then asking for the next\n\t   will always answer non-zero. *)\n\tIF pg_pfb = 0 THEN\n\t\tEXIT;\n\tEND_IF\n\n\t(* Do not match against the full arbitration identifier, just the PGN only.\n\t   This ignores the priority and the source address. *)\n\tIF pg_pfb^.PGN = pgn_u32 THEN\n\t\tIF pg_pfb^.Decode(message_s) THEN\n\t\t\tEXIT;\n\t\tEND_IF\n\tEND_IF\nEND_WHILE\n",
+                  "LineInfoPersistence": "(string)439ba59a-acd3-4773-b6e3-db71e10cdf4d_Impl_LineIds"
+                }
+              }
+            }
+          },
+          "Interface": {
+            "@Type": "a9ed5b7e",
+            "@Value": {
+              "TextDocument": {
+                "@Type": "f3878285",
+                "@Value": {
+                  "TextBlobForSerialisation": "(string)(* Receives a CAN frame reported by the BDS CAN receive callback\n\nImplement this method on an object registered with\nregisterCanRxCallback. It is called for frames received on the registered\nchannel.*)\nMETHOD CanRxCallback\nVAR_INPUT\n\t(* BDS CAN channel that received the frame.*)\n\tchnl_e : RC4X.bds_can_Chnl_te;\n\t(* Frame format value supplied by BDS.*)\n\tformat_u8 : USINT;\n\t(* CAN identifier supplied by BDS.*)\n\tid_u32 : UDINT;\n\t(* Number of data bytes in the frame.*)\n\tnumBytes_u8 : USINT;\n\t(* Pointer to the frame data bytes.*)\n\tdata_pau8 : POINTER TO USINT;\nEND_VAR\nVAR\n\tchnl_u8   : USINT;\n\tmessage_s : SAEJ1939.Message;\n\tpgIt_fb   : SAEJ1939.ParameterGroupIterator;\n\tpg_pfb    : POINTER TO SAEJ1939.ParameterGroup;\n\tpgn_u32   : UDINT;\n\ts32       : DINT;\nEND_VAR\n",
+                  "LineInfoPersistence": "(string)439ba59a-acd3-4773-b6e3-db71e10cdf4d_Decl_LineIds"
+                }
+              }
+            }
+          }
+        }
+      },
+      "TypeInfos": {
+        "3b83b776": "{3b83b776-fb25-43b8-99f2-3c507c9143fc}",
+        "a9ed5b7e": "{a9ed5b7e-75c5-4651-af16-d2c27e98cb94}",
+        "f3878285": "{f3878285-8e4f-490b-bb1b-9acbb7eb04db}",
+        "f8a58466": "{f8a58466-d7f6-439f-bbb8-d4600e41d099}",
+        "string": "System.String"
+      }
+    }
+  },
+  "FormatVersion": "1.0"
+}
