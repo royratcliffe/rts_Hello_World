@@ -37,13 +37,13 @@
               "TextDocument": {
                 "@Type": "f3878285",
                 "@Value": {
-                  "TextBlobForSerialisation": "(string){attribute 'qualified_only'}\n{attribute 'strict'}\nTYPE Mode_te : (\n\t\ttop := INF.EMPTY_STATE, (* infinity; the top-level outer state *)\n\t\tpost,                   (* power-on self-test; lasts for 1s *)\n\t\toperational,            (* fully operational *)\n\t\ttest,                   (* test mode *)\n\t\tstop                    (* emergency stop *)\n\t) UINT;\nEND_TYPE\n",
+                  "TextBlobForSerialisation": "(string){attribute 'qualified_only'}\n{attribute 'strict'}\nTYPE Mode_te : (\n\t\ttop := INF.EMPTY_STATE, (* infinity; the top-level outer state *)\n\t\tinit,                   (* first-cycle initialisation *)\n\t\tpost,                   (* power-on self-test; lasts for 1s *)\n\t\toperational,            (* fully operational *)\n\t\ttest,                   (* test mode *)\n\t\tstop                    (* emergency stop *)\n\t) UINT;\nEND_TYPE\n",
                   "LineInfoPersistence": "(string)e6d10309-9dad-475a-8472-cb0ac018329c_Decl_LineIds"
                 }
               }
             }
           },
-          "UniqueIdGenerator": "(string)52"
+          "UniqueIdGenerator": "(string)64"
         }
       },
       "TypeInfos": {
