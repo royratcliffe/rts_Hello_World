@@ -9,13 +9,29 @@
           "Name": "(string)Library Manager",
           "Properties": {
             "@Type": "2c41fa04:IDictionary",
-            "@Value": {}
+            "@Value": [
+              {
+                "@Key": "(Guid)2b939252-744a-453a-a81d-2c518c4e6dff",
+                "@Value": {
+                  "@Type": "2b939252",
+                  "@Value": {
+                    "PlaceholderResolution": {
+                      "@Type": "{}",
+                      "@Value": {
+                        "FloatingPointUtils": "(string)FloatingPointUtils, 4.0.0.0 (System)"
+                      }
+                    }
+                  }
+                }
+              }
+            ]
           },
           "TypeGuid": "(Guid)adb5cb65-8e1d-4a00-b70a-375ea27582f3",
           "EmbeddedTypeGuids": null
         }
       },
       "TypeInfos": {
+        "2b939252": "{2b939252-744a-453a-a81d-2c518c4e6dff}",
         "2c41fa04": "{2c41fa04-1834-41c1-816e-303c7aa2c05b}",
         "81297157": "{81297157-7ec9-45ce-845e-84cab2b88ade}",
         "Guid": "System.Guid",
@@ -113,13 +129,98 @@
                 }
               },
               {
+                "@Type": "4723ebe7",
+                "@Value": {
+                  "DefaultResolution": "(string)SAE J1939 Interfaces, * (Roy Ratcliffe)",
+                  "Optional": "(bool)False",
+                  "Params": null,
+                  "PlaceholderName": "(string)SAEJ1939",
+                  "ResolverGuid": "(Guid)b303f5ce-75ff-4668-a777-7da8debb449c",
+                  "Id": "(long)3701172692",
+                  "Namespace": "(string)SAEJ1939",
+                  "SystemLibrary": "(bool)False",
+                  "HideWhenReferencedAsDependency": "(bool)False",
+                  "PublishSymbolsInContainer": "(bool)False",
+                  "QualifiedOnly": "(bool)False",
+                  "LinkAllContent": "(bool)False"
+                }
+              },
+              {
+                "@Type": "4723ebe7",
+                "@Value": {
+                  "DefaultResolution": "(string)CannyIEC Library, * (Roy Ratcliffe)",
+                  "Optional": "(bool)False",
+                  "Params": null,
+                  "PlaceholderName": "(string)CannyIEC",
+                  "ResolverGuid": "(Guid)b303f5ce-75ff-4668-a777-7da8debb449c",
+                  "Id": "(long)1478684852",
+                  "Namespace": "(string)CANNY",
+                  "SystemLibrary": "(bool)False",
+                  "HideWhenReferencedAsDependency": "(bool)False",
+                  "PublishSymbolsInContainer": "(bool)False",
+                  "QualifiedOnly": "(bool)False",
+                  "LinkAllContent": "(bool)False"
+                }
+              },
+              {
+                "@Type": "4723ebe7",
+                "@Value": {
+                  "DefaultResolution": "(string)Rexroth Controller RC4x Library, * (Roy Ratcliffe)",
+                  "Optional": "(bool)False",
+                  "Params": null,
+                  "PlaceholderName": "(string)RexrothController4X",
+                  "ResolverGuid": "(Guid)b303f5ce-75ff-4668-a777-7da8debb449c",
+                  "Id": "(long)1985653793",
+                  "Namespace": "(string)RC4X",
+                  "SystemLibrary": "(bool)False",
+                  "HideWhenReferencedAsDependency": "(bool)False",
+                  "PublishSymbolsInContainer": "(bool)False",
+                  "QualifiedOnly": "(bool)False",
+                  "LinkAllContent": "(bool)False"
+                }
+              },
+              {
                 "@Type": "51a11660",
                 "@Value": {
                   "Optional": "(bool)False",
                   "Params": null,
-                  "Name": "(string)Hello_World_easyConfig, 2026.1219.840.54 (BODAS)",
-                  "Id": "(long)2274186859",
+                  "Name": "(string)Hello_World_easyConfig, 2026.1219.1110.44 (BODAS)",
+                  "Id": "(long)2692958724",
                   "Namespace": "(string)easyConfig",
+                  "SystemLibrary": "(bool)False",
+                  "HideWhenReferencedAsDependency": "(bool)False",
+                  "PublishSymbolsInContainer": "(bool)False",
+                  "QualifiedOnly": "(bool)False",
+                  "LinkAllContent": "(bool)False"
+                }
+              },
+              {
+                "@Type": "4723ebe7",
+                "@Value": {
+                  "DefaultResolution": "(string)Infinite Topology State Machines, * (Roy Ratcliffe)",
+                  "Optional": "(bool)False",
+                  "Params": null,
+                  "PlaceholderName": "(string)InfiniteState",
+                  "ResolverGuid": "(Guid)b303f5ce-75ff-4668-a777-7da8debb449c",
+                  "Id": "(long)2206346924",
+                  "Namespace": "(string)INF",
+                  "SystemLibrary": "(bool)False",
+                  "HideWhenReferencedAsDependency": "(bool)False",
+                  "PublishSymbolsInContainer": "(bool)False",
+                  "QualifiedOnly": "(bool)False",
+                  "LinkAllContent": "(bool)False"
+                }
+              },
+              {
+                "@Type": "4723ebe7",
+                "@Value": {
+                  "DefaultResolution": "(string)Rexroth Controller 4x CANopen, * (Roy Ratcliffe)",
+                  "Optional": "(bool)False",
+                  "Params": null,
+                  "PlaceholderName": "(string)RC4Xcanopen",
+                  "ResolverGuid": "(Guid)b303f5ce-75ff-4668-a777-7da8debb449c",
+                  "Id": "(long)2232140547",
+                  "Namespace": "(string)RC4X_canopen",
                   "SystemLibrary": "(bool)False",
                   "HideWhenReferencedAsDependency": "(bool)False",
                   "PublishSymbolsInContainer": "(bool)False",
@@ -132,6 +233,11 @@
           "PlaceholderRedirectionTable": {
             "@Type": "Hashtable:IDictionary",
             "@Value": {
+              "CannyIEC": "(string)CannyIEC Library, 0.7.0.0 (Roy Ratcliffe)",
+              "InfiniteState": "(string)Infinite Topology State Machines, 0.2.0.0 (Roy Ratcliffe)",
+              "RC4Xcanopen": "(string)Rexroth Controller 4x CANopen, 0.2.1.0 (Roy Ratcliffe)",
+              "RexrothController4X": "(string)Rexroth Controller RC4x Library, 0.3.1.0 (Roy Ratcliffe)",
+              "SAEJ1939": "(string)SAE J1939 Interfaces, 0.0.2.13 (Roy Ratcliffe)",
               "Standard": "(string)Standard, 3.5.22.0 (System)"
             }
           }
