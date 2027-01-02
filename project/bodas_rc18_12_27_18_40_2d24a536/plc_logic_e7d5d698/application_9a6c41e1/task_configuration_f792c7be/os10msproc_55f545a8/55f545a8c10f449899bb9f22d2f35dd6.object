@@ -51,7 +51,7 @@
             "@Type": "3e5ba045:IList",
             "@Value": []
           },
-          "Priority": "(string)1",
+          "Priority": "(string)2",
           "Watchdog": {
             "@Type": "97c20fcf",
             "@Value": {
@@ -83,7 +83,7 @@
               {
                 "@Type": "f194d1ef",
                 "@Value": {
-                  "Name": "(string)PLC_PRG",
+                  "Name": "(string)MAIN_TASK_PRG",
                   "Comment": "(string)"
                 }
               }
