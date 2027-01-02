@@ -42,7 +42,7 @@
               "TextDocument": {
                 "@Type": "f3878285",
                 "@Value": {
-                  "TextBlobForSerialisation": "(string)sysTime_fb();\n\nIF NOT (CANNY.SysTimeRtcHighResSet(sysTime_fb.us_u64) AND INF.SysTimeHighResSet(sysTime_fb.us_u64)) AND sysTime_errCnt_u16 < 16#DEAD THEN\n\tsysTime_errCnt_u16 := sysTime_errCnt_u16 + 1;\nEND_IF;\n",
+                  "TextBlobForSerialisation": "(string)sysTime_fb();\n\n(* The error counter reaches 16#DEAD at 1ms per cycle after\n   approximately 570 seconds, or roughly 9.5 minutes. *)\nIF NOT (CANNY.SysTimeRtcHighResSet(sysTime_fb.us_u64) AND INF.SysTimeHighResSet(sysTime_fb.us_u64)) AND sysTime_errCnt_u16 < 16#DEAD THEN\n\tsysTime_errCnt_u16 := sysTime_errCnt_u16 + 1;\nEND_IF;\n",
                   "LineInfoPersistence": "(string)b035b412-455b-4385-9458-d97b82c7bbfa_Impl_LineIds"
                 }
               }
@@ -60,7 +60,7 @@
               }
             }
           },
-          "UniqueIdGenerator": "(string)149",
+          "UniqueIdGenerator": "(string)151",
           "POULevel": {
             "@Type": "8e575c5b:Enum",
             "@Value": "Standard"

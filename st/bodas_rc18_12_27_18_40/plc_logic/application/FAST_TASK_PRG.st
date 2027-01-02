@@ -12,6 +12,8 @@ END_VAR
 (* --- Implementation --- *)
 sysTime_fb();
 
+(* The error counter reaches 16#DEAD at 1ms per cycle after
+   approximately 570 seconds, or roughly 9.5 minutes. *)
 IF NOT (CANNY.SysTimeRtcHighResSet(sysTime_fb.us_u64) AND INF.SysTimeHighResSet(sysTime_fb.us_u64)) AND sysTime_errCnt_u16 < 16#DEAD THEN
 	sysTime_errCnt_u16 := sysTime_errCnt_u16 + 1;
 END_IF;
