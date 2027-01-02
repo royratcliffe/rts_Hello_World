@@ -42,7 +42,7 @@
               "TextDocument": {
                 "@Type": "f3878285",
                 "@Value": {
-                  "TextBlobForSerialisation": "(string)sysTime_fb();\n\n(* The error counter reaches 16#DEAD at 1ms per cycle after\n   approximately 570 seconds, or roughly 9.5 minutes. *)\nIF NOT (CANNY.SysTimeRtcHighResSet(sysTime_fb.us_u64) AND INF.SysTimeHighResSet(sysTime_fb.us_u64)) AND sysTime_errCnt_u16 < 16#DEAD THEN\n\tsysTime_errCnt_u16 := sysTime_errCnt_u16 + 1;\nEND_IF;\n",
+                  "TextBlobForSerialisation": "(string)sysTime_fb();\n(* The error counter reaches 16#DEAD at 1ms per cycle after\n   approximately 570 seconds, or roughly 9.5 minutes. *)\nIF NOT (CANNY.SysTimeRtcHighResSet(sysTime_fb.us_u64) AND INF.SysTimeHighResSet(sysTime_fb.us_u64)) THEN\n\tsysTime_errCnt_u16 := LIMIT(0, sysTime_errCnt_u16 + 1, 16#DEAD);\nEND_IF;\n",
                   "LineInfoPersistence": "(string)b035b412-455b-4385-9458-d97b82c7bbfa_Impl_LineIds"
                 }
               }
@@ -54,13 +54,13 @@
               "TextDocument": {
                 "@Type": "f3878285",
                 "@Value": {
-                  "TextBlobForSerialisation": "(string)(* Reads the system time and attempts to set the high-resolution RTC on\n   each execution. The failure counter accumulates unsuccessful attempts\n   up to 16#DEAD. The high-resolution RTC uses microsecond resolution\n   monotonic time derived from the system clock. *)\nPROGRAM FAST_TASK_PRG\nVAR\n\tsysTime_fb         : RC4X.SysTime; (* Supplies the current monotonic system time. *)\n\tsysTime_errCnt_u16 : UINT;         (* Counts cycles where either time update fails; capped at 16#DEAD. *)\nEND_VAR\n",
+                  "TextBlobForSerialisation": "(string)(* Reads the system time and attempts to set the high-resolution RTC on\n   each execution. The failure counter accumulates unsuccessful attempts\n   up to 16#DEAD. The high-resolution RTC uses microsecond resolution\n   monotonic time derived from the system clock. *)\n{attribute 'analysis' := '-66'}\nPROGRAM FAST_TASK_PRG\nVAR\n\tsysTime_fb         : RC4X.SysTime; (* Supplies the current monotonic system time. *)\n\tsysTime_errCnt_u16 : UINT;         (* Counts cycles where either time update fails; capped at 16#DEAD. *)\nEND_VAR\n",
                   "LineInfoPersistence": "(string)b035b412-455b-4385-9458-d97b82c7bbfa_Decl_LineIds"
                 }
               }
             }
           },
-          "UniqueIdGenerator": "(string)151",
+          "UniqueIdGenerator": "(string)190",
           "POULevel": {
             "@Type": "8e575c5b:Enum",
             "@Value": "Standard"
