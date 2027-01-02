@@ -42,7 +42,7 @@
               "TextDocument": {
                 "@Type": "f3878285",
                 "@Value": {
-                  "TextBlobForSerialisation": "(string)",
+                  "TextBlobForSerialisation": "(string)l := MAIN_TASK_PRG.TransmitSAEJ1939(minAge_ms_u64 := 100);\n",
                   "LineInfoPersistence": "(string)a276dabe-1f9b-4cc9-b77c-29923b6a4de2_Impl_LineIds"
                 }
               }
@@ -54,13 +54,13 @@
               "TextDocument": {
                 "@Type": "f3878285",
                 "@Value": {
-                  "TextBlobForSerialisation": "(string)PROGRAM SLOW_TASK_PRG\nVAR\nEND_VAR\n",
+                  "TextBlobForSerialisation": "(string)PROGRAM SLOW_TASK_PRG\nVAR\nEND_VAR\nVAR_TEMP\n\tl : BOOL;\nEND_VAR\n",
                   "LineInfoPersistence": "(string)a276dabe-1f9b-4cc9-b77c-29923b6a4de2_Decl_LineIds"
                 }
               }
             }
           },
-          "UniqueIdGenerator": "(string)11",
+          "UniqueIdGenerator": "(string)61",
           "POULevel": {
             "@Type": "8e575c5b:Enum",
             "@Value": "Standard"
